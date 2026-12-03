@@ -1,0 +1,63 @@
+﻿Benutzer: [redacted] Aquarium ID: 17 Datum: 03.12.2021
+Analyse ID: 149112
+Basiswerte Wert Ang.Idealwert Differenz Status
+Salinität 33.10 PSU 35.00 PSU -1.90 PSU
+Karbonathärte 7.27 °dKH 7.50 °dKH -0.23 °dKH
+Mengenelemente Wert Ang.Idealwert Differenz Status
+Chlorid 18674 mg/l 18605 mg/l +69.20 mg/l
+Natrium 10298 mg/l 10336 mg/l -38.00 mg/l
+Magnesium 1258 mg/l 1236 mg/l +22.37 mg/l
+Schwefel 913.0 mg/l 864.5 mg/l +48.53 mg/l
+Calcium 398.2 mg/l 395.6 mg/l +2.61 mg/l
+Kalium 384.3 mg/l 383.4 mg/l +0.93 mg/l
+Brom 67.03 mg/l 62.96 mg/l +4.07 mg/l
+Strontium 7.43 mg/l 7.52 mg/l -0.09 mg/l
+Bor 4.33 mg/l 4.13 mg/l +0.20 mg/l
+Fluorid 1.26 mg/l 1.22 mg/l +0.04 mg/l
+Spurenelemente Wert Ang.Idealwert Differenz Status
+Lithium 173.5 μg/l 159.7 μg/l +13.76 μg/l
+Silicium 403.2 μg/l 93.96 μg/l +309.2 μg/l
+Iod 66.66 μg/l 61.08 μg/l +5.58 μg/l
+Barium 10.07 μg/l 9.40 μg/l +0.67 μg/l
+Molybdän 10.44 μg/l 11.28 μg/l -0.84 μg/l
+Nickel 1.97 μg/l 0.47 μg/l +1.50 μg/l
+ATI Aquaristik Inh. Elke Pritzel e.K. Herbert-Rust-Weg 14 59071 Hamm Tel. +49-(0) 2381-871012-0 E-Mail: info@atiaquaristik.com 1/4
+Benutzer: [redacted] Aquarium ID: 17 Datum: 03.12.2021
+Analyse ID: 149112
+Mangan 0.31 μg/l 0.94 μg/l -0.63 μg/l
+Arsen n.n 1.41 μg/l
+Beryllium n.n 0.09 μg/l
+Chrom n.n 0.47 μg/l
+Cobalt n.n 0.09 μg/l
+Eisen 0.79 μg/l 0.47 μg/l +0.32 μg/l
+Kupfer n.n 0.47 μg/l
+Selen n.n 0.47 μg/l
+Silber n.n 0.09 μg/l
+Vanadium 1.30 μg/l 1.41 μg/l -0.11 μg/l
+Zink 1.90 μg/l 1.88 μg/l +0.02 μg/l
+Zinn n.n 0.47 μg/l
+Nährstoffe Wert Ang.Idealwert Differenz Status
+Nitrat 1.29 mg/l 2.00 mg/l -0.71 mg/l
+Phosphor 36.86 μg/l 14.09 μg/l +22.77 μg/l
+Phosphat 0.11 mg/l 0.04 mg/l +0.07 mg/l
+Schadstoffe Wert Ang.Idealwert Differenz Status
+Aluminium n.n 0.09 μg/l
+Antimon n.n 0.09 μg/l
+Bismut n.n 0.09 μg/l
+Blei n.n 0.09 μg/l
+Cadmium n.n 0.19 μg/l
+ATI Aquaristik Inh. Elke Pritzel e.K. Herbert-Rust-Weg 14 59071 Hamm Tel. +49-(0) 2381-871012-0 E-Mail: info@atiaquaristik.com 2/4
+Benutzer: [redacted] Aquarium ID: 17 Datum: 03.12.2021
+Analyse ID: 149112
+Lanthan n.n n.n μg/l
+Thallium n.n 0.09 μg/l
+Titan n.n 0.09 μg/l
+Wolfram n.n n.n μg/l
+Quecksilber n.n n.n μg/l
+ATI Aquaristik Inh. Elke Pritzel e.K. Herbert-Rust-Weg 14 59071 Hamm Tel. +49-(0) 2381-871012-0 E-Mail: info@atiaquaristik.com 3/4
+Benutzer: [redacted] Aquarium ID: 17 Datum: 03.12.2021
+Analyse ID: 149112
+Empfehlungen:
+Supplement Priorität Handlung Tagesdosis Einheit Tage
+Mangan Empfohlen Dosierung 0,00 ml 1
+ATI Aquaristik Inh. Elke Pritzel e.K. Herbert-Rust-Weg 14 59071 Hamm Tel. +49-(0) 2381-871012-0 E-Mail: info@atiaquaristik.com 4/4

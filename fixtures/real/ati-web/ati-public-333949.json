@@ -1,0 +1,722 @@
+{
+  "source": "https://lab.atiaquaristik.com/publicAnalysis/333949",
+  "lab": "ati",
+  "medium": "web-page",
+  "uiLanguage": "en",
+  "tankName": "ATI North America Office Tank - 120 Gallons",
+  "tankVolumeLiter": 450,
+  "analysisId": 333949,
+  "analysisType": 1,
+  "dateArrived": "2025-07-03 11:05:04",
+  "dateAnalysed": "2025-07-04 06:58:26",
+  "salinityPsu": 36.0425,
+  "khValue": 7.11,
+  "nitrateValue": 0.198,
+  "qualityIndex": 80,
+  "childAnalysisId": 333950,
+  "childAnalysisType": 3,
+  "tank": [
+    {
+      "symbol": "Hg",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "Se",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0.511816,
+      "status": 0
+    },
+    {
+      "symbol": "Cd",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0.204726,
+      "status": 0
+    },
+    {
+      "symbol": "Sn",
+      "value": 1.20104,
+      "unit": "µg/l",
+      "idealValue": 0.511816,
+      "status": 0
+    },
+    {
+      "symbol": "Sb",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0.102363,
+      "status": 0
+    },
+    {
+      "symbol": "As",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0.511816,
+      "status": 0
+    },
+    {
+      "symbol": "Al.",
+      "value": 2.21445,
+      "unit": "µg/l",
+      "idealValue": 0.102363,
+      "status": 0
+    },
+    {
+      "symbol": "Pb",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0.102363,
+      "status": 0
+    },
+    {
+      "symbol": "Ti",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0.102363,
+      "status": 0
+    },
+    {
+      "symbol": "Cu",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0.511816,
+      "status": 0
+    },
+    {
+      "symbol": "Na",
+      "value": 11189.8,
+      "unit": "mg/l",
+      "idealValue": 11260,
+      "status": 0
+    },
+    {
+      "symbol": "Mg",
+      "value": 1411.65,
+      "unit": "mg/l",
+      "idealValue": 1346.08,
+      "status": 0
+    },
+    {
+      "symbol": "K",
+      "value": 456.129,
+      "unit": "mg/l",
+      "idealValue": 417.642,
+      "status": 1
+    },
+    {
+      "symbol": "Br",
+      "value": 86.1615,
+      "unit": "mg/l",
+      "idealValue": 68.5834,
+      "status": 1
+    },
+    {
+      "symbol": "B",
+      "value": 5.46238,
+      "unit": "mg/l",
+      "idealValue": 4.60635,
+      "status": 0
+    },
+    {
+      "symbol": "Sr",
+      "value": 7.79943,
+      "unit": "mg/l",
+      "idealValue": 8.29142,
+      "status": 0
+    },
+    {
+      "symbol": "S",
+      "value": 930.386,
+      "unit": "mg/l",
+      "idealValue": 931.505,
+      "status": 0
+    },
+    {
+      "symbol": "Li",
+      "value": 357.961,
+      "unit": "µg/l",
+      "idealValue": 174.018,
+      "status": 0
+    },
+    {
+      "symbol": "Ni",
+      "value": 1.24328,
+      "unit": "µg/l",
+      "idealValue": 0.511816,
+      "status": 0
+    },
+    {
+      "symbol": "Mo",
+      "value": 8.68676,
+      "unit": "µg/l",
+      "idealValue": 12.2836,
+      "status": 0
+    },
+    {
+      "symbol": "V",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 1.53545,
+      "status": -1
+    },
+    {
+      "symbol": "Zn",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 2.04726,
+      "status": -2
+    },
+    {
+      "symbol": "Mn",
+      "value": 0.241658,
+      "unit": "µg/l",
+      "idealValue": 1.02363,
+      "status": -1
+    },
+    {
+      "symbol": "I",
+      "value": 31.0527,
+      "unit": "µg/l",
+      "idealValue": 66.5361,
+      "status": -1
+    },
+    {
+      "symbol": "Cr",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0.511816,
+      "status": 0
+    },
+    {
+      "symbol": "Co",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0.102363,
+      "status": 0
+    },
+    {
+      "symbol": "Fe",
+      "value": 1.62658,
+      "unit": "µg/l",
+      "idealValue": 0.511816,
+      "status": 0
+    },
+    {
+      "symbol": "Ba",
+      "value": 1.88327,
+      "unit": "µg/l",
+      "idealValue": 10.2363,
+      "status": -2
+    },
+    {
+      "symbol": "Si",
+      "value": 191.934,
+      "unit": "µg/l",
+      "idealValue": 102.363,
+      "status": 0
+    },
+    {
+      "symbol": "P",
+      "value": 12.2966,
+      "unit": "µg/l",
+      "idealValue": 15.3545,
+      "status": 0
+    },
+    {
+      "symbol": "PO4",
+      "value": 0.0377014,
+      "unit": "mg/l",
+      "idealValue": 0.0460635,
+      "status": 0
+    },
+    {
+      "symbol": "Ca",
+      "value": 461.465,
+      "unit": "mg/l",
+      "idealValue": 430.949,
+      "status": 0
+    },
+    {
+      "symbol": "Be",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0.102363,
+      "status": 0
+    },
+    {
+      "symbol": "Ag",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0.102363,
+      "status": 0
+    },
+    {
+      "symbol": "Cl",
+      "value": 20394.2,
+      "unit": "mg/l",
+      "idealValue": 20267.9,
+      "status": 0
+    },
+    {
+      "symbol": "Tl",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0.102363,
+      "status": 0
+    },
+    {
+      "symbol": "Bi",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0.102363,
+      "status": 0
+    },
+    {
+      "symbol": "KH",
+      "value": 7.11,
+      "unit": "°dKH",
+      "idealValue": 7.5,
+      "status": 0
+    },
+    {
+      "symbol": "NO3",
+      "value": 0.198,
+      "unit": "mg/l",
+      "idealValue": 2,
+      "status": -1
+    },
+    {
+      "symbol": "F",
+      "value": 1.214,
+      "unit": "mg/l",
+      "idealValue": 1.33072,
+      "status": 0
+    },
+    {
+      "symbol": "W",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "La.",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "Sal. total",
+      "value": 36.0425,
+      "unit": "PSU",
+      "idealValue": 35,
+      "status": 0
+    },
+    {
+      "symbol": "Rb",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 133.072,
+      "status": -2
+    },
+    {
+      "symbol": "Nb",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "Nd",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "Zr",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "Ge",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "Ga",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "Te",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0,
+      "status": 0
+    }
+  ],
+  "rodi": [
+    {
+      "symbol": "Hg",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "Se",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "Cd",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "Sn",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "Sb",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "As",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "Al.",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "Pb",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "Ti",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "Cu",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "Na",
+      "value": null,
+      "unit": "mg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "Mg",
+      "value": null,
+      "unit": "mg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "K",
+      "value": null,
+      "unit": "mg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "Br",
+      "value": null,
+      "unit": "mg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "B",
+      "value": null,
+      "unit": "mg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "Sr",
+      "value": null,
+      "unit": "mg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "S",
+      "value": null,
+      "unit": "mg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "Li",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "Ni",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "Mo",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "V",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "Zn",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "Mn",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "I",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "Cr",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "Co",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "Fe",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "Ba",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "Si",
+      "value": 259.689,
+      "unit": "µg/l",
+      "idealValue": 0,
+      "status": 2
+    },
+    {
+      "symbol": "P",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "PO4",
+      "value": null,
+      "unit": "mg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "Ca",
+      "value": null,
+      "unit": "mg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "Be",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "Ag",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "Cl",
+      "value": null,
+      "unit": "mg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "Tl",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "Bi",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "KH",
+      "value": 0,
+      "unit": "°dKH",
+      "idealValue": 7.5,
+      "status": -2
+    },
+    {
+      "symbol": "NO3",
+      "value": 0,
+      "unit": "mg/l",
+      "idealValue": 2,
+      "status": -1
+    },
+    {
+      "symbol": "F",
+      "value": 0,
+      "unit": "mg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "W",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "La.",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "Sal. total",
+      "value": null,
+      "unit": "PSU",
+      "idealValue": 35,
+      "status": -2
+    },
+    {
+      "symbol": "Rb",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "Nb",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "Nd",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "Zr",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "Ge",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "Ga",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0,
+      "status": 0
+    },
+    {
+      "symbol": "Te",
+      "value": null,
+      "unit": "µg/l",
+      "idealValue": 0,
+      "status": 0
+    }
+  ]
+}

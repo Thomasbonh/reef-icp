@@ -1,0 +1,65 @@
+﻿Benutzer: [redacted] Aquarium ID: 21 Datum: 23.12.2017
+Analyse ID: 11343
+Messwert Wert Sollwert
+Karbonathärte: 7.96 °dKH 7.5 °dKH
+Salinität: 35.25 PSU 35 PSU
+Basiswerte Wert Ang.Idealwert Differenz Status
+Salinität (NaCl) 35.25 PSU 35.00 PSU +0.25 PSU
+Karbonathärte 7.96 °dKH 7.50 °dKH +0.46 °dKH
+Mengenelemente Wert Ang.Idealwert Differenz Status
+Chlorid 19919 mg/l 19942 mg/l -22.50 mg/l
+Natrium 11091 mg/l 11079 mg/l +12.40 mg/l
+Magnesium 1305 mg/l 1324 mg/l -19.39 mg/l
+Schwefel 934.5 mg/l 926.6 mg/l +7.93 mg/l
+Calcium 425.4 mg/l 424.0 mg/l +1.39 mg/l
+Kalium 410.3 mg/l 410.9 mg/l -0.62 mg/l
+Brom 68.71 mg/l 67.48 mg/l +1.23 mg/l
+Strontium 8.02 mg/l 8.06 mg/l -0.04 mg/l
+Bor 4.37 mg/l 4.43 mg/l -0.06 mg/l
+Fluorid 1.28 mg/l 1.30 mg/l -0.02 mg/l
+Spurenelemente Wert Ang.Idealwert Differenz Status
+Lithium 186.3 μg/l 171.2 μg/l +15.08 μg/l
+Silicium 20.06 μg/l 100.7 μg/l -80.65 μg/l
+Iod 66.44 μg/l 65.46 μg/l +0.98 μg/l
+Barium 5.63 μg/l 10.07 μg/l -4.44 μg/l
+ATI Aquaristik Inh. Elke Pritzel e.K. Herbert-Rust-Weg 14 59071 Hamm Tel. +49-(0) 2381-871012-0 E-Mail: info@atiaquaristik.com 1/4
+Benutzer: [redacted] Aquarium ID: 21 Datum: 23.12.2017
+Analyse ID: 11343
+Molybdän 11.65 μg/l 12.09 μg/l -0.44 μg/l
+Nickel n.u μg/l 0.50 μg/l -0.50 μg/l
+Mangan 1.21 μg/l 0.50 μg/l +0.71 μg/l
+Arsen n.u μg/l 1.51 μg/l -1.51 μg/l
+Beryllium n.u μg/l 0.10 μg/l -0.10 μg/l
+Chrom 0.48 μg/l 0.50 μg/l -0.02 μg/l
+Cobalt n.u μg/l 0.10 μg/l -0.10 μg/l
+Eisen 27.76 μg/l 0.50 μg/l +27.26 μg/l
+Kupfer n.u μg/l 0.50 μg/l -0.50 μg/l
+Selen n.u μg/l 0.50 μg/l -0.50 μg/l
+Silber n.u μg/l 0.10 μg/l -0.10 μg/l
+Vanadium 1.04 μg/l 1.51 μg/l -0.47 μg/l
+Zink 0.47 μg/l 2.01 μg/l -1.54 μg/l
+Zinn n.u μg/l 0.50 μg/l -0.50 μg/l
+Nährstoffe Wert Ang.Idealwert Differenz Status
+Nitrat 0.01 mg/l 2.00 mg/l -1.99 mg/l
+Phosphor n.u μg/l 8.06 μg/l -8.06 μg/l
+Phosphat n.u mg/l 0.02 mg/l -0.02 mg/l
+Schadstoffe Wert Ang.Idealwert Differenz Status
+Aluminium 0.29 μg/l 0.10 μg/l +0.19 μg/l
+Antimon n.u μg/l 0.10 μg/l -0.10 μg/l
+Bismut n.u μg/l 0.10 μg/l -0.10 μg/l
+ATI Aquaristik Inh. Elke Pritzel e.K. Herbert-Rust-Weg 14 59071 Hamm Tel. +49-(0) 2381-871012-0 E-Mail: info@atiaquaristik.com 2/4
+Benutzer: [redacted] Aquarium ID: 21 Datum: 23.12.2017
+Analyse ID: 11343
+Blei n.u μg/l 0.10 μg/l -0.10 μg/l
+Cadmium n.u μg/l 0.20 μg/l -0.20 μg/l
+Lanthan n.u μg/l n.u μg/l +n.u μg/l
+Thallium n.u μg/l 0.10 μg/l -0.10 μg/l
+Titan n.u μg/l 0.10 μg/l -0.10 μg/l
+Wolfram n.u μg/l n.u μg/l +n.u μg/l
+Quecksilber n.u μg/l n.u μg/l +n.u μg/l
+ATI Aquaristik Inh. Elke Pritzel e.K. Herbert-Rust-Weg 14 59071 Hamm Tel. +49-(0) 2381-871012-0 E-Mail: info@atiaquaristik.com 3/4
+Benutzer: [redacted] Aquarium ID: 21 Datum: 23.12.2017
+Analyse ID: 11343
+Empfehlungen:
+Supplement Priorität Handlung Tagesdosis Einheit Tage
+ATI Aquaristik Inh. Elke Pritzel e.K. Herbert-Rust-Weg 14 59071 Hamm Tel. +49-(0) 2381-871012-0 E-Mail: info@atiaquaristik.com 4/4

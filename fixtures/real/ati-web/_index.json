@@ -1,0 +1,222 @@
+﻿[
+  {
+    "file": "ati-public-13532.json",
+    "analysisId": 13532,
+    "tank": "Cubicus",
+    "dateAnalysed": "2018-02-14 16:36:39",
+    "salinityPsu": 33.345,
+    "tankValues": 25,
+    "rodiValues": 0,
+    "outOfRange": 2
+  },
+  {
+    "file": "ati-public-13621.json",
+    "analysisId": 13621,
+    "tank": "[tank name redacted]",
+    "dateAnalysed": "2018-02-16 10:05:19",
+    "salinityPsu": 34.1364,
+    "tankValues": 20,
+    "rodiValues": 0,
+    "outOfRange": 3
+  },
+  {
+    "file": "ati-public-328597.json",
+    "analysisId": 328597,
+    "tank": "ATI North America Office Tank - 120 Gallons",
+    "dateAnalysed": "2025-05-23 17:44:26",
+    "salinityPsu": 35.6479,
+    "tankValues": 28,
+    "rodiValues": 3,
+    "outOfRange": 10
+  },
+  {
+    "file": "ati-public-329796.json",
+    "analysisId": 329796,
+    "tank": "ATI North America Office Tank - 120 Gallons",
+    "dateAnalysed": "2025-06-02 18:53:45",
+    "salinityPsu": 35.3932,
+    "tankValues": 39,
+    "rodiValues": 3,
+    "outOfRange": 9
+  },
+  {
+    "file": "ati-public-331314.json",
+    "analysisId": 331314,
+    "tank": "ATI North America Office Tank - 120 Gallons",
+    "dateAnalysed": "2025-06-12 18:49:40",
+    "salinityPsu": 36.0939,
+    "tankValues": 26,
+    "rodiValues": 4,
+    "outOfRange": 7
+  },
+  {
+    "file": "ati-public-333949.json",
+    "analysisId": 333949,
+    "tank": "ATI North America Office Tank - 120 Gallons",
+    "dateAnalysed": "2025-07-04 06:58:26",
+    "salinityPsu": 36.0425,
+    "tankValues": 25,
+    "rodiValues": 4,
+    "outOfRange": 6
+  },
+  {
+    "file": "ati-public-336463.json",
+    "analysisId": 336463,
+    "tank": "ATI North America Office Tank - 120 Gallons",
+    "dateAnalysed": "2025-07-23 11:27:18",
+    "salinityPsu": 36.7398,
+    "tankValues": 25,
+    "rodiValues": 5,
+    "outOfRange": 9
+  },
+  {
+    "file": "ati-public-339762.json",
+    "analysisId": 339762,
+    "tank": "ATI North America Office Tank - 120 Gallons",
+    "dateAnalysed": "2025-08-15 19:57:30",
+    "salinityPsu": 35.0797,
+    "tankValues": 26,
+    "rodiValues": 4,
+    "outOfRange": 6
+  },
+  {
+    "file": "ati-public-344873.json",
+    "analysisId": 344873,
+    "tank": "ATI North America Office Tank - 120 Gallons",
+    "dateAnalysed": "2025-09-22 10:41:48",
+    "salinityPsu": 35.2874,
+    "tankValues": 20,
+    "rodiValues": 3,
+    "outOfRange": 6
+  },
+  {
+    "file": "ati-public-345857.json",
+    "analysisId": 345857,
+    "tank": "ATI North America Office Tank - 120 Gallons",
+    "dateAnalysed": "2025-09-29 09:02:16",
+    "salinityPsu": 36.1935,
+    "tankValues": 25,
+    "rodiValues": 3,
+    "outOfRange": 8
+  },
+  {
+    "file": "ati-public-348260.json",
+    "analysisId": 348260,
+    "tank": "ATI North America Office Tank - 120 Gallons",
+    "dateAnalysed": "2025-10-15 19:16:09",
+    "salinityPsu": 36.8505,
+    "tankValues": 26,
+    "rodiValues": 3,
+    "outOfRange": 10
+  },
+  {
+    "file": "ati-public-351646.json",
+    "analysisId": 351646,
+    "tank": "ATI North America Office Tank - 120 Gallons",
+    "dateAnalysed": "2025-11-08 22:33:54",
+    "salinityPsu": 36.1181,
+    "tankValues": 23,
+    "rodiValues": 3,
+    "outOfRange": 8
+  },
+  {
+    "file": "ati-public-356200.json",
+    "analysisId": 356200,
+    "tank": "ATI North America Office Tank - 120 Gallons",
+    "dateAnalysed": "2025-12-10 12:03:29",
+    "salinityPsu": 33.93,
+    "tankValues": 27,
+    "rodiValues": 3,
+    "outOfRange": 12
+  },
+  {
+    "file": "ati-public-357609.json",
+    "analysisId": 357609,
+    "tank": "ATI North America Office Tank - 120 Gallons",
+    "dateAnalysed": "2025-12-20 07:21:03",
+    "salinityPsu": 33.2339,
+    "tankValues": 22,
+    "rodiValues": 3,
+    "outOfRange": 6
+  },
+  {
+    "file": "ati-public-360419.json",
+    "analysisId": 360419,
+    "tank": "ATI North America Office Tank - 120 Gallons",
+    "dateAnalysed": "2026-01-15 07:33:43",
+    "salinityPsu": 33.8756,
+    "tankValues": 25,
+    "rodiValues": 4,
+    "outOfRange": 8
+  },
+  {
+    "file": "ati-public-364846.json",
+    "analysisId": 364846,
+    "tank": "ATI North America Office Tank - 120 Gallons",
+    "dateAnalysed": "2026-02-13 10:54:37",
+    "salinityPsu": 35.3916,
+    "tankValues": 28,
+    "rodiValues": 5,
+    "outOfRange": 8
+  },
+  {
+    "file": "ati-public-367707.json",
+    "analysisId": 367707,
+    "tank": "ATI North America Office Tank - 120 Gallons",
+    "dateAnalysed": "2026-03-04 07:44:18",
+    "salinityPsu": 35.3925,
+    "tankValues": 22,
+    "rodiValues": 4,
+    "outOfRange": 5
+  },
+  {
+    "file": "ati-public-371951.json",
+    "analysisId": 371951,
+    "tank": "ATI North America Office Tank - 120 Gallons",
+    "dateAnalysed": "2026-04-01 07:07:33",
+    "salinityPsu": 35.0779,
+    "tankValues": 22,
+    "rodiValues": 8,
+    "outOfRange": 6
+  },
+  {
+    "file": "ati-public-375075.json",
+    "analysisId": 375075,
+    "tank": "ATI North America Office Tank - 120 Gallons",
+    "dateAnalysed": "2026-04-24 06:54:25",
+    "salinityPsu": 36.3447,
+    "tankValues": 22,
+    "rodiValues": 6,
+    "outOfRange": 6
+  },
+  {
+    "file": "ati-public-378136.json",
+    "analysisId": 378136,
+    "tank": "ATI North America Office Tank - 120 Gallons",
+    "dateAnalysed": "2026-05-18 09:28:21",
+    "salinityPsu": 36.3365,
+    "tankValues": 25,
+    "rodiValues": 3,
+    "outOfRange": 6
+  },
+  {
+    "file": "ati-public-381309.json",
+    "analysisId": 381309,
+    "tank": "ATI North America Office Tank - 120 Gallons",
+    "dateAnalysed": "2026-06-10 12:02:31",
+    "salinityPsu": 36.5826,
+    "tankValues": 23,
+    "rodiValues": 3,
+    "outOfRange": 10
+  },
+  {
+    "file": "ati-public-386188.json",
+    "analysisId": 386188,
+    "tank": "ATI North America Office Tank - 120 Gallons",
+    "dateAnalysed": "2026-07-21 07:43:15",
+    "salinityPsu": 36.1767,
+    "tankValues": 26,
+    "rodiValues": 5,
+    "outOfRange": 4
+  }
+]

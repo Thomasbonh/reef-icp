@@ -1,0 +1,321 @@
+{
+  "_warning": "Generated from the parser output. This records behaviour, it does not validate it. See fixtures/real/ati/*.expected.json for the two transcriptions that do.",
+  "generatedFrom": "fixtures/real/ati/ati-absolute-ocean-charge-2.txt",
+  "reports": [
+    {
+      "lab": "ati",
+      "usable": true,
+      "submissionId": null,
+      "reportId": "11343",
+      "sampleDate": "2017-12-23",
+      "salinityPsu": 35.25,
+      "waterType": "tank",
+      "measurements": [
+        {
+          "element": "Sal",
+          "rawValue": "35.25",
+          "rawUnit": "PSU",
+          "status": "measured",
+          "valueUgL": null
+        },
+        {
+          "element": "KH",
+          "rawValue": "7.96",
+          "rawUnit": "°dKH",
+          "status": "measured",
+          "valueUgL": null
+        },
+        {
+          "element": "Cl",
+          "rawValue": "19919",
+          "rawUnit": "mg/l",
+          "status": "measured",
+          "valueUgL": 19919000
+        },
+        {
+          "element": "Na",
+          "rawValue": "11091",
+          "rawUnit": "mg/l",
+          "status": "measured",
+          "valueUgL": 11091000
+        },
+        {
+          "element": "Mg",
+          "rawValue": "1305",
+          "rawUnit": "mg/l",
+          "status": "measured",
+          "valueUgL": 1305000
+        },
+        {
+          "element": "S",
+          "rawValue": "934.5",
+          "rawUnit": "mg/l",
+          "status": "measured",
+          "valueUgL": 934500
+        },
+        {
+          "element": "Ca",
+          "rawValue": "425.4",
+          "rawUnit": "mg/l",
+          "status": "measured",
+          "valueUgL": 425400
+        },
+        {
+          "element": "K",
+          "rawValue": "410.3",
+          "rawUnit": "mg/l",
+          "status": "measured",
+          "valueUgL": 410300
+        },
+        {
+          "element": "Br",
+          "rawValue": "68.71",
+          "rawUnit": "mg/l",
+          "status": "measured",
+          "valueUgL": 68710
+        },
+        {
+          "element": "Sr",
+          "rawValue": "8.02",
+          "rawUnit": "mg/l",
+          "status": "measured",
+          "valueUgL": 8020
+        },
+        {
+          "element": "B",
+          "rawValue": "4.37",
+          "rawUnit": "mg/l",
+          "status": "measured",
+          "valueUgL": 4370
+        },
+        {
+          "element": "F",
+          "rawValue": "1.28",
+          "rawUnit": "mg/l",
+          "status": "measured",
+          "valueUgL": 1280
+        },
+        {
+          "element": "Li",
+          "rawValue": "186.3",
+          "rawUnit": "μg/l",
+          "status": "measured",
+          "valueUgL": 186.3
+        },
+        {
+          "element": "Si",
+          "rawValue": "20.06",
+          "rawUnit": "μg/l",
+          "status": "measured",
+          "valueUgL": 20.06
+        },
+        {
+          "element": "I",
+          "rawValue": "66.44",
+          "rawUnit": "μg/l",
+          "status": "measured",
+          "valueUgL": 66.44
+        },
+        {
+          "element": "Ba",
+          "rawValue": "5.63",
+          "rawUnit": "μg/l",
+          "status": "measured",
+          "valueUgL": 5.63
+        },
+        {
+          "element": "Mo",
+          "rawValue": "11.65",
+          "rawUnit": "μg/l",
+          "status": "measured",
+          "valueUgL": 11.65
+        },
+        {
+          "element": "Ni",
+          "rawValue": "n.u",
+          "rawUnit": "μg/l",
+          "status": "not_measured",
+          "valueUgL": null
+        },
+        {
+          "element": "Mn",
+          "rawValue": "1.21",
+          "rawUnit": "μg/l",
+          "status": "measured",
+          "valueUgL": 1.21
+        },
+        {
+          "element": "As",
+          "rawValue": "n.u",
+          "rawUnit": "μg/l",
+          "status": "not_measured",
+          "valueUgL": null
+        },
+        {
+          "element": "Be",
+          "rawValue": "n.u",
+          "rawUnit": "μg/l",
+          "status": "not_measured",
+          "valueUgL": null
+        },
+        {
+          "element": "Cr",
+          "rawValue": "0.48",
+          "rawUnit": "μg/l",
+          "status": "measured",
+          "valueUgL": 0.48
+        },
+        {
+          "element": "Co",
+          "rawValue": "n.u",
+          "rawUnit": "μg/l",
+          "status": "not_measured",
+          "valueUgL": null
+        },
+        {
+          "element": "Fe",
+          "rawValue": "27.76",
+          "rawUnit": "μg/l",
+          "status": "measured",
+          "valueUgL": 27.76
+        },
+        {
+          "element": "Cu",
+          "rawValue": "n.u",
+          "rawUnit": "μg/l",
+          "status": "not_measured",
+          "valueUgL": null
+        },
+        {
+          "element": "Se",
+          "rawValue": "n.u",
+          "rawUnit": "μg/l",
+          "status": "not_measured",
+          "valueUgL": null
+        },
+        {
+          "element": "Ag",
+          "rawValue": "n.u",
+          "rawUnit": "μg/l",
+          "status": "not_measured",
+          "valueUgL": null
+        },
+        {
+          "element": "V",
+          "rawValue": "1.04",
+          "rawUnit": "μg/l",
+          "status": "measured",
+          "valueUgL": 1.04
+        },
+        {
+          "element": "Zn",
+          "rawValue": "0.47",
+          "rawUnit": "μg/l",
+          "status": "measured",
+          "valueUgL": 0.47
+        },
+        {
+          "element": "Sn",
+          "rawValue": "n.u",
+          "rawUnit": "μg/l",
+          "status": "not_measured",
+          "valueUgL": null
+        },
+        {
+          "element": "NO3",
+          "rawValue": "0.01",
+          "rawUnit": "mg/l",
+          "status": "measured",
+          "valueUgL": 10
+        },
+        {
+          "element": "P",
+          "rawValue": "n.u",
+          "rawUnit": "μg/l",
+          "status": "not_measured",
+          "valueUgL": null
+        },
+        {
+          "element": "PO4",
+          "rawValue": "n.u",
+          "rawUnit": "mg/l",
+          "status": "not_measured",
+          "valueUgL": null
+        },
+        {
+          "element": "Al",
+          "rawValue": "0.29",
+          "rawUnit": "μg/l",
+          "status": "measured",
+          "valueUgL": 0.29
+        },
+        {
+          "element": "Sb",
+          "rawValue": "n.u",
+          "rawUnit": "μg/l",
+          "status": "not_measured",
+          "valueUgL": null
+        },
+        {
+          "element": "Bi",
+          "rawValue": "n.u",
+          "rawUnit": "μg/l",
+          "status": "not_measured",
+          "valueUgL": null
+        },
+        {
+          "element": "Pb",
+          "rawValue": "n.u",
+          "rawUnit": "μg/l",
+          "status": "not_measured",
+          "valueUgL": null
+        },
+        {
+          "element": "Cd",
+          "rawValue": "n.u",
+          "rawUnit": "μg/l",
+          "status": "not_measured",
+          "valueUgL": null
+        },
+        {
+          "element": "La",
+          "rawValue": "n.u",
+          "rawUnit": "μg/l",
+          "status": "not_measured",
+          "valueUgL": null
+        },
+        {
+          "element": "Tl",
+          "rawValue": "n.u",
+          "rawUnit": "μg/l",
+          "status": "not_measured",
+          "valueUgL": null
+        },
+        {
+          "element": "Ti",
+          "rawValue": "n.u",
+          "rawUnit": "μg/l",
+          "status": "not_measured",
+          "valueUgL": null
+        },
+        {
+          "element": "W",
+          "rawValue": "n.u",
+          "rawUnit": "μg/l",
+          "status": "not_measured",
+          "valueUgL": null
+        },
+        {
+          "element": "Hg",
+          "rawValue": "n.u",
+          "rawUnit": "μg/l",
+          "status": "not_measured",
+          "valueUgL": null
+        }
+      ],
+      "parseWarnings": [
+        "19 parameters use the marker \"n.u\", which this report does not explain; they are recorded as not measured rather than as below the detection limit: Ni, As, Be, Co, Cu, Se, Ag, Sn, P, PO4, Sb, Bi, Pb, Cd, La, Tl, Ti, W, Hg"
+      ]
+    }
+  ]
+}

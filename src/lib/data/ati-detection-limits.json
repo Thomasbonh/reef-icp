@@ -1,0 +1,172 @@
+{
+  "_source": {
+    "lab": "ati",
+    "from": "fixtures/real/ati-web/_element-catalogue.json",
+    "origin": "ATI element catalogue, fields lower_detection_limit_s (aquarium sample) and lower_detection_limit_o (RO/DI sample)",
+    "retrieved": "2026-07-31",
+    "unit": "the element's own reporting unit, i.e. the unit field below",
+    "note": "lower_detection_limit_o is null for every element in the capture — ATI does not publish a separate RO/DI limit."
+  },
+  "bySymbol": {
+    "Ag": {
+      "unit": "µg/l",
+      "sample": 0.02,
+      "rodi": null
+    },
+    "As": {
+      "unit": "µg/l",
+      "sample": 0.05,
+      "rodi": null
+    },
+    "Ba": {
+      "unit": "µg/l",
+      "sample": 0.25,
+      "rodi": null
+    },
+    "Be": {
+      "unit": "µg/l",
+      "sample": 0.001,
+      "rodi": null
+    },
+    "Co": {
+      "unit": "µg/l",
+      "sample": 0.03,
+      "rodi": null
+    },
+    "Cr": {
+      "unit": "µg/l",
+      "sample": 0.08,
+      "rodi": null
+    },
+    "Cu": {
+      "unit": "µg/l",
+      "sample": 0.07,
+      "rodi": null
+    },
+    "Fe": {
+      "unit": "µg/l",
+      "sample": 0.2,
+      "rodi": null
+    },
+    "Mn": {
+      "unit": "µg/l",
+      "sample": 0.02,
+      "rodi": null
+    },
+    "Mo": {
+      "unit": "µg/l",
+      "sample": 0.05,
+      "rodi": null
+    },
+    "Ni": {
+      "unit": "µg/l",
+      "sample": 0.15,
+      "rodi": null
+    },
+    "Rb": {
+      "unit": "µg/l",
+      "sample": 0.1,
+      "rodi": null
+    },
+    "Se": {
+      "unit": "µg/l",
+      "sample": 0.2,
+      "rodi": null
+    },
+    "Sn": {
+      "unit": "µg/l",
+      "sample": 0.07,
+      "rodi": null
+    },
+    "V": {
+      "unit": "µg/l",
+      "sample": 0.05,
+      "rodi": null
+    },
+    "Zn": {
+      "unit": "µg/l",
+      "sample": 0.25,
+      "rodi": null
+    },
+    "Al.": {
+      "unit": "µg/l",
+      "sample": 0.07,
+      "rodi": null
+    },
+    "Bi": {
+      "unit": "µg/l",
+      "sample": 0.015,
+      "rodi": null
+    },
+    "Cd": {
+      "unit": "µg/l",
+      "sample": 0.05,
+      "rodi": null
+    },
+    "Ga": {
+      "unit": "µg/l",
+      "sample": 0.001,
+      "rodi": null
+    },
+    "Ge": {
+      "unit": "µg/l",
+      "sample": 0.001,
+      "rodi": null
+    },
+    "Hg": {
+      "unit": "µg/l",
+      "sample": 0.07,
+      "rodi": null
+    },
+    "La.": {
+      "unit": "µg/l",
+      "sample": 0.01,
+      "rodi": null
+    },
+    "Nb": {
+      "unit": "µg/l",
+      "sample": 0.07,
+      "rodi": null
+    },
+    "Nd": {
+      "unit": "µg/l",
+      "sample": 0.05,
+      "rodi": null
+    },
+    "Pb": {
+      "unit": "µg/l",
+      "sample": 0.02,
+      "rodi": null
+    },
+    "Sb": {
+      "unit": "µg/l",
+      "sample": 0.2,
+      "rodi": null
+    },
+    "Te": {
+      "unit": "µg/l",
+      "sample": 0.001,
+      "rodi": null
+    },
+    "Ti": {
+      "unit": "µg/l",
+      "sample": 0.2,
+      "rodi": null
+    },
+    "Tl": {
+      "unit": "µg/l",
+      "sample": 0.02,
+      "rodi": null
+    },
+    "W": {
+      "unit": "µg/l",
+      "sample": 0.02,
+      "rodi": null
+    },
+    "Zr": {
+      "unit": "µg/l",
+      "sample": 0.075,
+      "rodi": null
+    }
+  }
+}

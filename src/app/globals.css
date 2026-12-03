@@ -1,0 +1,1006 @@
+@import "tailwindcss";
+
+/*
+ * Written by hand. No component library.
+ *
+ * The register is a measuring instrument, not a product page: a pale instrument-panel
+ * ground, a cool ink, hairline grids, and every number set in a monospace with tabular
+ * figures so columns of measurements line up on the decimal.
+ *
+ * Deviation uses two opposed signals rather than one accent — clay below natural
+ * seawater, deep teal above — so direction is readable without a legend.
+ */
+
+:root {
+  --panel: #eef1f2;
+  --panel-raised: #f8fafa;
+  --ink: #14212a;
+  --ink-soft: #55686f;
+  --ink-faint: #8798a0;
+  --rule: #c9d4d7;
+  --rule-strong: #9fb0b5;
+
+  --low: #a8563a;
+  --high: #1c6a7c;
+  --neutral: #55686f;
+  --alert: #8a4b12;
+
+  --gutter: clamp(1rem, 4vw, 3.5rem);
+  --font-text: var(--font-plex-sans), system-ui, sans-serif;
+  --font-figure: var(--font-plex-mono), ui-monospace, monospace;
+}
+
+html {
+  background: var(--panel);
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  font-family: var(--font-text);
+  font-size: 15px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+.figure {
+  font-family: var(--font-figure);
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+  letter-spacing: -0.01em;
+}
+
+/* ---------------------------------------------------------------- masthead */
+
+.masthead {
+  border-bottom: 1px solid var(--rule-strong);
+  padding: 1.25rem var(--gutter) 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 2rem;
+  align-items: baseline;
+}
+
+.masthead h1 {
+  margin: 0;
+  font-size: 1.0625rem;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+
+.masthead p {
+  margin: 0;
+  color: var(--ink-soft);
+  max-width: 46ch;
+  font-size: 0.875rem;
+}
+
+main {
+  padding: 0 var(--gutter) 5rem;
+}
+
+/* ---------------------------------------------------------------- limits */
+
+.limits {
+  margin: 2.5rem 0 0;
+  max-width: 46rem;
+  border-top: 1px solid var(--rule-strong);
+  padding-top: 1rem;
+}
+
+.limits h2 {
+  margin: 0 0 0.6rem;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+
+.limits ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.limits li {
+  padding: 0.3rem 0;
+  font-size: 0.9375rem;
+  color: var(--ink-soft);
+}
+
+.limits strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+/* -------------------------------------------------------------- drop zone */
+
+.intake {
+  margin: 3rem 0 0;
+  max-width: 46rem;
+}
+
+.dropzone {
+  display: block;
+  width: 100%;
+  border: 1px solid var(--rule-strong);
+  background: var(--panel-raised);
+  padding: 3rem 2rem;
+  text-align: left;
+  cursor: pointer;
+  color: inherit;
+  font: inherit;
+  transition: border-color 120ms, background-color 120ms;
+}
+
+.dropzone:hover,
+.dropzone:focus-visible {
+  border-color: var(--ink);
+  outline: none;
+}
+
+.dropzone[data-dragging="true"] {
+  border-color: var(--high);
+  background: #fff;
+}
+
+.dropzone[data-busy="true"] {
+  cursor: progress;
+  color: var(--ink-soft);
+}
+
+.dropzone strong {
+  display: block;
+  font-size: 1.0625rem;
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+}
+
+.dropzone span {
+  color: var(--ink-soft);
+  font-size: 0.875rem;
+}
+
+.intake-notes {
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+  color: var(--ink-soft);
+  font-size: 0.8125rem;
+}
+
+.intake-notes li {
+  padding: 0.15rem 0;
+}
+
+/* --------------------------------------------------------------- messages */
+
+.notice {
+  margin: 1.5rem 0 0;
+  border-left: 3px solid var(--alert);
+  background: var(--panel-raised);
+  padding: 0.85rem 1rem;
+  max-width: 60rem;
+}
+
+.notice h2 {
+  margin: 0 0 0.35rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--alert);
+}
+
+.notice p,
+.notice li {
+  margin: 0.2rem 0;
+  font-size: 0.875rem;
+  color: var(--ink);
+}
+
+.notice a {
+  color: var(--high);
+}
+
+.notice ul {
+  margin: 0;
+  padding-left: 1.1rem;
+}
+
+.notice[data-tone="fault"] {
+  border-left-color: var(--low);
+}
+
+.notice[data-tone="fault"] h2 {
+  color: var(--low);
+}
+
+/* --------------------------------------------------------------- specimen */
+
+.specimen {
+  margin: 2.5rem 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 2.5rem;
+  border-top: 1px solid var(--rule-strong);
+  border-bottom: 1px solid var(--rule);
+  padding: 0.9rem 0;
+}
+
+.specimen div {
+  padding: 0.15rem 0;
+}
+
+.specimen dt {
+  font-size: 0.6875rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+
+.specimen dd {
+  margin: 0.1rem 0 0;
+  font-size: 0.9375rem;
+}
+
+.report-evidence {
+  margin: 1.5rem 0 0;
+  max-width: 60rem;
+  padding: 0.9rem 1rem;
+  border-left: 3px solid var(--rule-strong);
+  background: var(--panel-raised);
+}
+
+.report-evidence h2 {
+  margin: 0 0 0.65rem;
+  color: var(--ink-faint);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.report-evidence dl {
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.7rem 1.5rem;
+}
+
+.report-evidence dt {
+  color: var(--ink-faint);
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.report-evidence dd {
+  margin: 0.15rem 0 0;
+  color: var(--ink-soft);
+  font-size: 0.8rem;
+  line-height: 1.45;
+}
+
+.beta-feedback {
+  margin: 2rem 0 0;
+  max-width: 60rem;
+  border-top: 1px solid var(--rule);
+  padding-top: 1rem;
+}
+
+.beta-feedback h2 {
+  margin: 0;
+  font-size: 0.9375rem;
+}
+
+.beta-feedback p {
+  margin: 0.4rem 0 0;
+  max-width: 52rem;
+  color: var(--ink-soft);
+  font-size: 0.8125rem;
+  line-height: 1.5;
+}
+
+.beta-feedback-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem 1rem;
+}
+
+.beta-feedback-actions span {
+  color: var(--ink-soft);
+  font-size: 0.75rem;
+}
+
+/* ---------------------------------------------------------------- view bar */
+
+.viewbar {
+  margin: 2rem 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.75rem 1.5rem;
+  border-left: 3px solid var(--high);
+  background: var(--panel-raised);
+  padding: 0.85rem 1rem;
+  max-width: 60rem;
+}
+
+.viewbar[data-single="true"] {
+  border-left-color: var(--rule-strong);
+}
+
+.viewbar p {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--ink-soft);
+  flex: 1 1 22rem;
+}
+
+.viewbar-choice {
+  display: flex;
+  border: 1px solid var(--rule-strong);
+}
+
+.viewbar-choice button {
+  background: none;
+  border: none;
+  border-right: 1px solid var(--rule-strong);
+  padding: 0.35rem 0.8rem;
+  font: inherit;
+  font-size: 0.8125rem;
+  color: var(--ink-soft);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.viewbar-choice button:last-child {
+  border-right: none;
+}
+
+.viewbar-choice button[data-active="true"] {
+  background: var(--ink);
+  color: var(--panel-raised);
+}
+
+.scaled {
+  color: var(--ink-faint);
+  font-size: 0.75rem;
+  font-family: var(--font-figure);
+}
+
+/*
+ * The verdict. The only thing above the table, and the answer to "what am I looking at".
+ * Set in body type at reading width — not a card, not a callout, no rule around it. It
+ * earns its place by being first and short.
+ */
+.verdict {
+  margin: 2rem 0 0;
+  max-width: 62ch;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--ink);
+}
+
+.verdict strong {
+  font-weight: 600;
+}
+
+.verdict .figure {
+  white-space: nowrap;
+}
+
+/* Order control. Sits with the table, not above the verdict. */
+.readout-controls {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  margin: 1.75rem 0 -0.5rem;
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+
+.readout-controls button {
+  border: 0;
+  background: none;
+  padding: 0.1rem 0;
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  color: var(--ink-soft);
+  cursor: pointer;
+  border-bottom: 1px solid transparent;
+}
+
+.readout-controls button[data-active='true'] {
+  color: var(--ink);
+  border-bottom-color: var(--ink);
+}
+
+/*
+ * A folded section. The header row is the control; the count is the point of it, so the
+ * count is the only figure in the row and sits where the eye lands after the label.
+ */
+.readout tbody.folded > tr > th {
+  padding: 0;
+}
+
+.readout tbody.folded button {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  width: 100%;
+  padding: 0.7rem 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  text-align: left;
+  color: var(--ink-soft);
+  cursor: pointer;
+}
+
+.readout tbody.folded button:hover {
+  color: var(--ink);
+}
+
+.readout tbody.folded .marker {
+  width: 0.8rem;
+  color: var(--ink-faint);
+  font-family: var(--font-figure);
+}
+
+.readout tbody.folded .count {
+  color: var(--ink);
+}
+
+.readout tbody.folded .hint {
+  flex: 1;
+  font-size: 0.7rem;
+  font-weight: 400;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--ink-faint);
+}
+
+.readout tbody.folded[data-open='true'] .hint {
+  color: var(--ink-soft);
+}
+
+.readout td.empty {
+  padding: 1.25rem 0;
+  color: var(--ink-faint);
+  font-size: 0.85rem;
+}
+
+/* The gap, as a number, beside its bar. */
+.readout .gap {
+  display: inline-block;
+  margin-left: 0.75rem;
+  font-size: 0.75rem;
+  color: var(--ink-soft);
+}
+
+/* A disclosure inside running prose. Reads as a link, behaves as a button. */
+.inline-disclosure {
+  border: 0;
+  background: none;
+  padding: 0;
+  font: inherit;
+  color: var(--ink);
+  cursor: pointer;
+  border-bottom: 1px solid var(--rule-strong);
+}
+
+/*
+ * The dispersion column. Deliberately quiet: the deviation axis is the signature element
+ * and this must not compete with it. The weight is the readable number, the spread below
+ * it is a footnote in the same cell.
+ */
+.dispersion {
+  white-space: nowrap;
+  padding-left: 1.25rem;
+  line-height: 1.25;
+}
+
+.dispersion-head {
+  cursor: help;
+}
+
+.dispersion .weight {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--ink);
+}
+
+/* Below 1x the gap is inside the method's own scatter. Receded, not flagged red. */
+.dispersion .weight[data-weak='true'] {
+  color: var(--ink-faint);
+}
+
+.dispersion .weight-none {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--ink-faint);
+}
+
+.dispersion .spread {
+  display: block;
+  font-size: 0.7rem;
+  color: var(--ink-faint);
+}
+
+/*
+ * The share of a gap that is the salinity correction. Faint by default; at half or more
+ * the gap is mostly a unit conversion and the row has to say so plainly, so it takes the
+ * body ink. No colour — this is a fact about the arithmetic, not an alarm.
+ */
+.dispersion .salinity-share {
+  display: block;
+  font-size: 0.65rem;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+
+.dispersion .salinity-share[data-dominant='true'] {
+  color: var(--ink-soft);
+  border-top: 1px dotted var(--rule);
+  padding-top: 0.1rem;
+}
+
+.sensitivity {
+  margin: 2rem 0 0;
+  padding: 1rem 1.25rem 1.25rem;
+  border-left: 2px solid var(--rule-strong);
+  background: var(--paper-sunk, transparent);
+  max-width: 68ch;
+}
+
+.sensitivity h3 {
+  margin: 0 0 0.6rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+.sensitivity p {
+  margin: 0 0 0.6rem;
+  font-size: 0.8rem;
+  line-height: 1.55;
+  color: var(--ink-soft);
+}
+
+.sensitivity-list {
+  margin: 0.8rem 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.3rem;
+}
+
+.sensitivity-list li {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+  font-size: 0.8rem;
+}
+
+.sensitivity-list .symbol {
+  min-width: 2.5rem;
+  color: var(--ink);
+}
+
+.sensitivity-list .crosses {
+  font-size: 0.7rem;
+  color: var(--ink-soft);
+}
+
+.dispersion-note {
+  margin: 1.25rem 0 0;
+  max-width: 62ch;
+  font-size: 0.8rem;
+  line-height: 1.55;
+  color: var(--ink-soft);
+}
+
+/*
+ * The instrument tag. Only present on rows the plasma did not measure, so it has to read
+ * as an annotation on the name — not as a second value competing with the reading.
+ */
+.family {
+  color: var(--ink-faint);
+  font-size: 0.7rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  border-bottom: 1px dotted var(--rule);
+  cursor: help;
+}
+
+/* ----------------------------------------------------------------- readout */
+
+.readout {
+  margin: 2.5rem 0 0;
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.readout caption {
+  text-align: left;
+  color: var(--ink-soft);
+  font-size: 0.8125rem;
+  padding-bottom: 0.75rem;
+}
+
+.readout th {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  text-align: left;
+  padding: 0 0.75rem 0.5rem 0;
+  border-bottom: 1px solid var(--rule-strong);
+  white-space: nowrap;
+}
+
+.readout th.right,
+.readout td.right {
+  text-align: right;
+}
+
+.readout tbody th[scope="rowgroup"] {
+  padding-top: 1.6rem;
+  font-size: 0.6875rem;
+  color: var(--ink);
+  border-bottom-color: var(--rule);
+}
+
+.readout td {
+  padding: 0.45rem 0.75rem 0.45rem 0;
+  border-bottom: 1px solid var(--rule);
+  vertical-align: middle;
+}
+
+.symbol {
+  font-weight: 600;
+  width: 3.5rem;
+}
+
+.name {
+  color: var(--ink-soft);
+  width: 11rem;
+}
+
+.value {
+  width: 7rem;
+  white-space: nowrap;
+}
+
+.unit {
+  color: var(--ink-faint);
+  font-size: 0.8125rem;
+  padding-left: 0.45ch;
+}
+
+.reference {
+  width: 7rem;
+  color: var(--ink-soft);
+  white-space: nowrap;
+}
+
+.marker-off {
+  color: var(--ink-faint);
+  font-size: 0.8125rem;
+  font-style: normal;
+}
+
+tr[data-significant="true"] .value {
+  font-weight: 600;
+}
+
+/* --------------------------------------------------------- deviation axis */
+
+.axis {
+  position: relative;
+  height: 1.5rem;
+  min-width: 12rem;
+}
+
+.axis-line {
+  position: absolute;
+  inset: 50% 0 auto;
+  height: 1px;
+  background: var(--rule-strong);
+}
+
+.axis-tick {
+  position: absolute;
+  top: 25%;
+  bottom: 25%;
+  width: 1px;
+  background: var(--rule-strong);
+}
+
+.axis-centre {
+  position: absolute;
+  top: 8%;
+  bottom: 8%;
+  width: 1px;
+  background: var(--ink-faint);
+}
+
+.axis-bar {
+  position: absolute;
+  top: calc(50% - 2px);
+  height: 4px;
+}
+
+.axis-bar[data-direction="low"] {
+  background: var(--low);
+}
+
+.axis-bar[data-direction="high"] {
+  background: var(--high);
+}
+
+.axis-bar[data-direction="none"] {
+  background: var(--neutral);
+}
+
+.axis-dot {
+  position: absolute;
+  top: calc(50% - 4px);
+  width: 8px;
+  height: 8px;
+  margin-left: -4px;
+  border-radius: 50%;
+}
+
+.axis-dot[data-direction="low"] {
+  background: var(--low);
+}
+
+.axis-dot[data-direction="high"] {
+  background: var(--high);
+}
+
+.axis-dot[data-direction="none"] {
+  background: var(--neutral);
+}
+
+.axis-pin {
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 0.75rem;
+  line-height: 1;
+}
+
+.axis-pin[data-direction="low"] {
+  color: var(--low);
+}
+
+.axis-pin[data-direction="high"] {
+  color: var(--high);
+}
+
+.axis-pin[data-direction="none"] {
+  color: var(--neutral);
+}
+
+.axis-legend {
+  display: flex;
+  justify-content: space-between;
+  color: var(--ink-faint);
+  font-size: 0.6875rem;
+  margin-top: 0.35rem;
+}
+
+/* --------------------------------------------------------- evidence register */
+
+.evidence-register {
+  margin: 4rem 0 0;
+  padding-top: 1rem;
+  border-top: 1px solid var(--rule-strong);
+}
+
+.section-heading {
+  max-width: 48rem;
+}
+
+.section-heading > p:first-child {
+  margin: 0 0 0.35rem;
+  color: var(--ink-faint);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.section-heading h2 {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+
+.section-heading h2 + p {
+  margin: 0.55rem 0 0;
+  color: var(--ink-soft);
+  max-width: 68ch;
+}
+
+.evidence-table-wrap {
+  margin-top: 1.5rem;
+  overflow-x: auto;
+}
+
+.evidence-table {
+  width: 100%;
+  min-width: 68rem;
+  border-collapse: collapse;
+  font-size: 0.8rem;
+}
+
+.evidence-table th,
+.evidence-table td {
+  padding: 0.75rem 1rem 0.75rem 0;
+  border-bottom: 1px solid var(--rule);
+  text-align: left;
+  vertical-align: top;
+}
+
+.evidence-table thead th {
+  color: var(--ink-faint);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.evidence-table tbody th {
+  width: 13rem;
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.evidence-table tbody td {
+  color: var(--ink-soft);
+  line-height: 1.45;
+}
+
+.source-list {
+  display: block;
+  margin-top: 0.25rem;
+  color: var(--ink-faint);
+  font-size: 0.7rem;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+.source-list a {
+  color: var(--high);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+
+.source-list .retrieved {
+  white-space: nowrap;
+}
+
+.evidence-rules {
+  margin: 1rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.5rem;
+  list-style: none;
+  color: var(--ink-soft);
+  font-size: 0.75rem;
+}
+
+.colophon {
+  margin: 4rem 0 0;
+  padding-top: 1rem;
+  border-top: 1px solid var(--rule);
+  color: var(--ink-faint);
+  font-size: 0.8125rem;
+  max-width: 60rem;
+}
+
+.colophon a {
+  color: var(--ink-soft);
+}
+
+.reset {
+  margin-top: 1.5rem;
+  background: none;
+  border: 1px solid var(--rule-strong);
+  padding: 0.4rem 0.9rem;
+  font: inherit;
+  font-size: 0.875rem;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.reset:hover {
+  border-color: var(--ink);
+}
+
+@media (max-width: 46rem) {
+  .report-evidence dl {
+    grid-template-columns: 1fr;
+  }
+
+  .evidence-table-wrap {
+    overflow: visible;
+  }
+
+  .evidence-table {
+    min-width: 0;
+  }
+
+  .evidence-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  .evidence-table,
+  .evidence-table tbody,
+  .evidence-table tr,
+  .evidence-table th,
+  .evidence-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .evidence-table tr {
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .evidence-table tbody th,
+  .evidence-table tbody td {
+    width: auto;
+    padding: 0;
+    border: 0;
+  }
+
+  .evidence-table tbody td {
+    margin-top: 0.75rem;
+  }
+
+  .evidence-table tbody th::before,
+  .evidence-table tbody td::before {
+    content: attr(data-label);
+    display: block;
+    margin-bottom: 0.15rem;
+    color: var(--ink-faint);
+    font-size: 0.62rem;
+    font-weight: 600;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+  }
+
+  .name,
+  .reference,
+  .readout th.reference-head,
+  .readout th.name-head {
+    display: none;
+  }
+}

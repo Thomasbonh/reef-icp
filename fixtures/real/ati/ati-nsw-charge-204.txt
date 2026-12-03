@@ -1,0 +1,382 @@
+Aquarium
+NSW
+Netto-Volumen
+10 Liter
+Grund der Analyse
+---
+Barcode
+(ID: 292301)
+Erstellt Im Labor angekommen Ausgewertet
+27.08.2024 27.08.2024 27.08.2024
+Qualitätsbewertung:
+Die Qualität Ihres Aquarienwassers wird anhand des
+Scores im Kreis bewertet. Je näher dieser an 100 liegt,
+desto besser ist die Qualität. Des Weiteren können Sie
+anhand des Balkendiagramms erkennen, in welchen
+Bereichen gegebenenfalls Probleme auftreten.
+Mengenelemente 100 / 100
+Spurenelemente 99 / 100
+Schadstoffe 100 / 100
+Basiswerte 100 / 100
+Auswertung Salzwasser
+Basiswerte
+Sal. total
+Salinität
+33.68 PSU
+Idealwert: 35.00 PSU
+TOP
+Naturnah
+KH
+Karbonathärte
+7.50 °dKH
+Idealwert: 7.50 °dKH
+TOP
+Naturnah
+Mengenelemente
+Cl
+Chlorid
+18937 mg/l
+Idealwert: 18944 mg/l
+TOP
+Naturnah
+Na
+Natrium
+10528 mg/l
+Idealwert: 10524 mg/l
+TOP
+Naturnah
+Mg
+Magnesium
+1262 mg/l
+Idealwert: 1258 mg/l
+TOP
+Naturnah
+S
+Schwefel
+903.8 mg/l
+Idealwert: 870.6 mg/l
+TOP
+Naturnah
+Ca
+Calcium
+405.6 mg/l
+Idealwert: 402.8 mg/l
+TOP
+Naturnah
+K
+Kalium
+391.1 mg/l
+Idealwert: 390.4 mg/l
+TOP
+Naturnah
+Br
+Brom
+65.73 mg/l
+Idealwert: 64.10 mg/l
+TOP
+Naturnah
+Sr
+Strontium
+7.92 mg/l
+Idealwert: 7.75 mg/l
+TOP
+Naturnah
+B
+Bor
+4.36 mg/l
+Idealwert: 4.31 mg/l
+TOP
+Naturnah
+F
+Fluorid
+1.20 mg/l
+Idealwert: 1.24 mg/l
+TOP
+Naturnah
+lab.atiaquaristik.com
+by ATI Aquaristik
+Herbert-Rust-Weg 14
+59071 Hamm
+Tel. +49-(0) 2381-871012-0
+E-Mail: info@atiaquaristik.com Seite 1
+Spurenelemente
+Li
+Lithium
+183.4 μg/l
+Idealwert: 162.6 μg/l
+TOP
+Naturnah
+Si
+Silicium
+221.1 μg/l
+Idealwert: 95.67 μg/l
+TOP
+Naturnah
+I
+Jod
+51.17 μg/l
+Idealwert: 62.19 μg/l
+TOP
+Naturnah
+Ba
+Barium
+15.82 μg/l
+Idealwert: 9.57 μg/l
+TOP
+Naturnah
+Mo
+Molybdän
+11.24 μg/l
+Idealwert: 11.48 μg/l
+TOP
+Naturnah
+Ni
+Nickel
+0.61 μg/l
+Idealwert: 0.48 μg/l
+TOP
+Naturnah
+Mn
+Mangan
+6.50 μg/l
+Idealwert: 0.96 μg/l
+TOP
+Naturnah
+As
+Arsen
+---
+Idealwert: 0.48 μg/l
+TOP
+Naturnah
+Be
+Beryllium
+---
+Idealwert: 0.10 μg/l
+TOP
+Naturnah
+Cr
+Chrom
+---
+Idealwert: 0.48 μg/l
+TOP
+Naturnah
+Co
+Cobalt
+---
+Idealwert: 0.10 μg/l
+TOP
+Naturnah
+Fe
+Eisen
+13.01 μg/l
+Idealwert: 0.48 μg/l
+TOP
+Naturnah
+Cu
+Kupfer
+---
+Idealwert: 0.48 μg/l
+TOP
+Naturnah
+Se
+Selen
+---
+Idealwert: 0.48 μg/l
+TOP
+Naturnah
+Ag
+Silber
+---
+Idealwert: 0.10 μg/l
+TOP
+Naturnah
+V
+Vanadium
+2.22 μg/l
+Idealwert: 1.44 μg/l
+TOP
+Naturnah
+Zn
+Zink
+8.32 μg/l
+Idealwert: 1.91 μg/l
+ERHÖHT
+Achtung
+Sn
+Zinn
+---
+Idealwert: 0.48 μg/l
+TOP
+Naturnah
+Nährstoffe
+NO3
+Nitrat
+0.89 mg/l
+Idealwert: 2.00 mg/l
+WENIG
+Achtung
+P
+Phosphor
+30.61 μg/l
+Idealwert: 14.35 μg/l
+ERHÖHT
+Achtung
+PO4
+Phosphat
+0.09 mg/l
+Idealwert: 0.04 mg/l
+ERHÖHT
+Achtung
+lab.atiaquaristik.com
+by ATI Aquaristik
+Herbert-Rust-Weg 14
+59071 Hamm
+Tel. +49-(0) 2381-871012-0
+E-Mail: info@atiaquaristik.com Seite 2
+Schadstoffe
+Al.
+Aluminium
+1.20 μg/l
+Idealwert: 0.10 μg/l
+TOP
+Naturnah
+Sb
+Antimon
+---
+Idealwert: 0.10 μg/l
+TOP
+Naturnah
+Bi
+Bismut
+---
+Idealwert: 0.10 μg/l
+TOP
+Naturnah
+Pb
+Blei
+---
+Idealwert: 0.10 μg/l
+TOP
+Naturnah
+Cd
+Cadmium
+---
+Idealwert: 0.19 μg/l
+TOP
+Naturnah
+La.
+Lanthan
+---
+Idealwert: 0.00 μg/l
+TOP
+Naturnah
+Tl
+Thallium
+---
+Idealwert: 0.10 μg/l
+TOP
+Naturnah
+Ti
+Titan
+---
+Idealwert: 0.10 μg/l
+TOP
+Naturnah
+W
+Wolfram
+---
+Idealwert: 0.00 μg/l
+TOP
+Naturnah
+Hg
+Quecksilber
+---
+Idealwert: 0.00 μg/l
+TOP
+Naturnah
+Empfehlungen
+Die nachfolgenden Empfehlungen wurden für das Aquarium NSW mit 10 Litern Inhalt berechnet.
+Empfohlene Handlungen
+Zink Empfohlen
+Zink ist erhöht. Quelle finden und beseitigen (z.B. korrodierende Metalle, kontaminierte Wasserpflege, Osmosewasser,...).
+Phosphor Empfohlen
+Phosphor ist erhöht. Verbessern Sie die Filterung und/oder reduzieren Sie die Futterzufuhr. Überprüfen Sie das Osmosewasser.
+Nitrat Empfohlen
+Dosieren Sie 0.05 ml Nutrition N pro Tag. Reduzieren Sie die Dosis, wenn der Nitratwert 2 mg/l übersteigt.
+Empfohlene Supplement Dosierung
+* Pro Tag soll nur eine Portion dosiert werden.
+lab.atiaquaristik.com
+by ATI Aquaristik
+Herbert-Rust-Weg 14
+59071 Hamm
+Tel. +49-(0) 2381-871012-0
+E-Mail: info@atiaquaristik.com Seite 3
+Diagramme
+Zusammensetzung des Aquarienwassers
+Das Diagramm zeigt, ob die Konzentrationen der
+Mengenelemente in Ihrer Wasserprobe zu der gemessenen
+Salinität passen oder ob einzelne Elemente zu dieser erhöht
+oder reduziert sind. Beachten Sie die unterschiedlichen
+Konzentrationsbereiche auf der X-Achse.
+Hintergrund: Natürliches Meerwasser besteht aus den gleichen
+Elementen in festen Proportionen. Nur die Konzentrationen der
+Elemente steigen oder fallen proportional zur Salinität. Deshalb
+ändern sich auch die Idealwerte mit der Salinität.
+Grüner Pfeil
+Wert ist relativ natürlich.
+Gelber Pfeil
+Wert wird zunehmend unnatürlicher.
+Roter Pfeil
+Wert unnatürlich.
+Elementverhältnisse
+Dieses Diagramm zeigt, ob die Elementversorgung
+angemessen ist oder ob die Verhältnisse von bestimmten
+Elementpaaren aufgrund einer unausgewogenen Versorgung
+verschoben sind. Der Pfeil zeigt in Richtung des Elements mit
+erhöhter Konzentration. Nur das Verhältnis der Elemente
+zueinander wird bewertet. Die Bewertung der einzelnen
+Messwerte kann davon abweichen.
+Hintergrund: Die Riffbewohner entziehen dem Aquarienwasser
+verschiedene Elemente. Um diesen Verbrauch auszugleichen
+und ein naturgetreues Wasser zu erhalten, werden
+Wasserwechsel durchgeführt und Wasserzusätze verwendet.
+Dies gelingt nicht immer bedarfsgerecht.
+Grüner Pfeil
+Verhältnis naturnah.
+Gelber Pfeil
+Verhältnis leicht verschoben.
+Roter Pfeil
+Verhältnis drastisch verschoben.
+lab.atiaquaristik.com
+by ATI Aquaristik
+Herbert-Rust-Weg 14
+59071 Hamm
+Tel. +49-(0) 2381-871012-0
+E-Mail: info@atiaquaristik.com Seite 4
+Wachstumsfaktoren
+Dieses Diagramm zeigt, ob wichtige Wachstumsfaktoren im
+Gleichgewicht oder in einem Missverhältnis zueinander stehen.
+Der Pfeil zeigt in Richtung des Faktors mit erhöhter
+Konzentration. Nur das Verhältnis der Faktoren zueinander
+wird bewertet. Die Bewertung der einzelnen Messwerte kann
+davon abweichen.
+Hintergrund: Zu den wichtigsten Wachstumsfaktoren zählen die
+Karbonathärte, die Calciumkonzentration und der
+Phosphorgehalt. Wenn diese Werte leicht erhöht sind, wird das
+Wachstum normalerweise begünstigt, während stark erhöhte
+oder reduzierte Werte das Wachstum bremsen. Wenn es ein
+Ungleichgewicht zwischen diesen Faktoren gibt, kann dies das
+Wachstum der Korallen ungünstig beeinflussen und im
+schlimmsten Fall zu Gewebeschäden führen.
+Grüner Pfeil
+Gleichgewicht zwischen Faktoren in Ordnung.
+Gelber Pfeil
+Faktoren zunehmend im Missverhältnis zueinander.
+Roter Pfeil
+Faktoren im Missverhältnis zueinander.
+lab.atiaquaristik.com
+by ATI Aquaristik
+Herbert-Rust-Weg 14
+59071 Hamm
+Tel. +49-(0) 2381-871012-0
+E-Mail: info@atiaquaristik.com Seite 5

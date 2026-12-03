@@ -1,0 +1,63 @@
+﻿Benutzer: [redacted] Aquarium ID: 17 Datum: 30.08.2022
+Analyse ID: 190487
+Basiswerte Wert Ang.Idealwert Differenz Status
+Salinität 33.37 PSU 35.00 PSU -1.63 PSU
+Karbonathärte 7.26 °dKH 7.50 °dKH -0.24 °dKH
+Mengenelemente Wert Ang.Idealwert Differenz Status
+Chlorid 18777 mg/l 18879 mg/l -101.70 mg/l
+Natrium 10545 mg/l 10488 mg/l +56.80 mg/l
+Magnesium 1265 mg/l 1254 mg/l +11.18 mg/l
+Schwefel 892.0 mg/l 877.2 mg/l +14.81 mg/l
+Calcium 404.3 mg/l 401.4 mg/l +2.89 mg/l
+Kalium 385.8 mg/l 389.0 mg/l -3.22 mg/l
+Brom 63.28 mg/l 63.88 mg/l -0.60 mg/l
+Strontium 7.67 mg/l 7.63 mg/l +0.04 mg/l
+Bor 4.17 mg/l 4.20 mg/l -0.03 mg/l
+Fluorid 1.27 mg/l 1.24 mg/l +0.03 mg/l
+Spurenelemente Wert Ang.Idealwert Differenz Status
+Lithium 163.4 μg/l 162.1 μg/l +1.31 μg/l
+Silicium 72.83 μg/l 95.35 μg/l -22.52 μg/l
+Iod 67.40 μg/l 61.98 μg/l +5.42 μg/l
+Barium 11.86 μg/l 9.53 μg/l +2.33 μg/l
+Molybdän 18.48 μg/l 11.44 μg/l +7.04 μg/l
+Nickel n.n 0.48 μg/l
+ATI Aquaristik - Herbert-Rust-Weg 14 - 59071 Hamm - Tel. +49-(0) 2381-871012-0 - E-Mail: info@atiaquaristik.com 1/4
+Benutzer: [redacted] Aquarium ID: 17 Datum: 30.08.2022
+Analyse ID: 190487
+Mangan n.n 0.95 μg/l
+Arsen n.n 1.43 μg/l
+Beryllium n.n 0.10 μg/l
+Chrom n.n 0.48 μg/l
+Cobalt n.n 0.10 μg/l
+Eisen n.n 0.48 μg/l
+Kupfer n.n 0.48 μg/l
+Selen n.n 0.48 μg/l
+Silber n.n 0.10 μg/l
+Vanadium 0.86 μg/l 1.43 μg/l -0.57 μg/l
+Zink 1.19 μg/l 1.91 μg/l -0.72 μg/l
+Zinn n.n 0.48 μg/l
+Nährstoffe Wert Ang.Idealwert Differenz Status
+Nitrat 0.30 mg/l 2.00 mg/l -1.70 mg/l
+Phosphor 22.95 μg/l 14.30 μg/l +8.65 μg/l
+Phosphat 0.07 mg/l 0.04 mg/l +0.03 mg/l
+Schadstoffe Wert Ang.Idealwert Differenz Status
+Aluminium 1.09 μg/l 0.10 μg/l +0.99 μg/l
+Antimon n.n 0.10 μg/l
+Bismut n.n 0.10 μg/l
+Blei n.n 0.10 μg/l
+Cadmium n.n 0.19 μg/l
+ATI Aquaristik - Herbert-Rust-Weg 14 - 59071 Hamm - Tel. +49-(0) 2381-871012-0 - E-Mail: info@atiaquaristik.com 2/4
+Benutzer: [redacted] Aquarium ID: 17 Datum: 30.08.2022
+Analyse ID: 190487
+Lanthan n.n n.n μg/l
+Thallium n.n 0.10 μg/l
+Titan n.n 0.10 μg/l
+Wolfram n.n n.n μg/l
+Quecksilber n.n n.n μg/l
+ATI Aquaristik - Herbert-Rust-Weg 14 - 59071 Hamm - Tel. +49-(0) 2381-871012-0 - E-Mail: info@atiaquaristik.com 3/4
+Benutzer: [redacted] Aquarium ID: 17 Datum: 30.08.2022
+Analyse ID: 190487
+Empfehlungen:
+Supplement Priorität Handlung Tagesdosis Einheit Tage
+Mangan Empfohlen Dosierung 0,00 ml 1
+ATI Aquaristik - Herbert-Rust-Weg 14 - 59071 Hamm - Tel. +49-(0) 2381-871012-0 - E-Mail: info@atiaquaristik.com 4/4

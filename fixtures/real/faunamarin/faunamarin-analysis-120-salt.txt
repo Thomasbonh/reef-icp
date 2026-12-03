@@ -1,0 +1,185 @@
+Seite 1 von 2 04.03.2020
+1
+-
+10.01.2019
+10.01.2019
+%
+52 99% 51,7 - 53.0 - 54,5
+1.023 100% 1,022 - 1.023 - 1,024
+1,026 - 1,027
+34.403 98% 34,0 - 35.0 - 36,0
+8.28 100% 7,9 - 8.3 - 8,4
+8.3 114% 6,5 - 7.25 - 8,5
+1.26 0,04 - 2,5
+2.963 115% 2,3 - 2.58 - 3,0
+19222 99% 18700 - 19500 - 20300 19555.47
+Na 10900 102% 9500 - 10700 - 11500 11089.1
+S 1020 113% 850 - 900 - 950 1037.7
+2936 109% 2550 - 2700 - 2850 2986.93
+K 396 100% 380 - 395 - 420 402.87
+B 7.25 161% 3,8 - 4.5 - 5,5 7.38
+Magnesium Mg 1336 99% 1200 - 1350 - 1450 1359.18
+Calcium Ca 414 97% 400 - 425 - 440 421.18
+Strontium Sr 7.9 99% 6,5 - 8 - 9 8.04
+Br 53.2 79% 55,0 - 67 - 75,0 54.12
+1.22 94% 0,90 - 1.3 - 1,60 1.24
+I 0.17 262% 0,06 - 0.065 - 0,08 0.17
+Sal. 0.983 98% 0,97 - 1 - 1,03 1 0,98
+KH 1.145 114% 0,90 - 1 - 1,17 1 1,14
+Mg 38.834 101% 33,3 - 38.6 - 42,6 1 1,01
+Ca 12.034 99% 11,1 - 12.1 - 12,9 1 0,99
+Sr 0.23 100% 0,18 - 0.23 - 0,26 1 1,00
+K 11.511 102% 10,6 - 11.3 - 12,4 1 1,02
+B 0.211 162% 0,11 - 0.13 - 0,16
+558.728 100% 519 - 557 - 597
+85.341 111% 71 - 77 - 84
+6.547 91% 6,60 - 7.2 - 8,00
+2.878 96% ~ 3.0
+Magnesium : Calcium Mg/Ca 3.227 101% 2,7 - 3.2 - 3,6
+Calcium : Strontium Ca/Sr 52.405 99% 44,0 - 53 - 68,0
+43.607 84% 34,0 - 52 - 83,0
+7.176 36% 11,0 - 20 - 29,0
+Analysennummer:
+Methodik: SRL spezifisch für Meerwasser mittels
+Ionenchromatographie (IC). ICP-OES (induktiv-
+gekoppeltes Plasma mit optischer Emissions-
+Spektrometrie) und weiteren elektronischen Verfahren.Probenart: Meerwasser
+Entnahmestelle: Fauna Marin Salz
+Volumen Aquarium in Liter: Probenentnahme erfolgt nach DIN-Norm durch
+Auftraggeber.Entnahmedatum:
+Probeneingang: Empfehlungswerte sind optimiert für
+Korallenriffaquarien.
+Physikalisch-chemische Grundwerte
+gemessen Referenzbereich Methodik
+Elektr. Leitfähigkeit (mS/cm 25°C) Sonde
+Dichte (kg/Liter. berechnet 25°C) berechnet
+relative Dichte (berechnet 25°C) n.n. berechnet
+Salinität (psu. berechnet) Sonde Detaillierte Infos zu den Elementen sowie
+pH-Wert Sonde konkrete Handlungs-Empfehlungen und
+Karbonathärte (in °dKH) Titration genaue Dosieranleitungen findest Du unter:
+CO2-Gehalt (mg/l) berechnet https://lab.faunamarin.de/de/home/analysis/120
+Säurebindungsvermögen pH 4.3 (mmol/L) Titration
+Geruch keiner keiner olfaktorisch
+Färbung farblos farblos visuell
+Makroelemente. Kalkhaushalt-Elemente (Mg. Ca. Sr) und Halogene (Br. F. I)
+in mg/Liter (1 mg = 0.001 g)
+gemessen Referenzbereich rel. 35 psu
+Chlorid (IC) Cl-
+Natrium
+Schwefel Die Prozent-Angaben hinter den
+Sulfat (IC) SO4
+2- gemessenen Werten stellen den Messwert
+Kalium in Relation zum Optimal-Wert dar.
+Bor 100 % bedeutet. dass der Wert im Becken
+genau dem Optimal-Wert entspricht. bei
+Werten über 100% ist zu viel im Aquarium.
+bei Werten unter 100% sollte der Wert
+Brom Entsprechend Link oben angehoben werden.
+Fluorid (IC) F-
+Iod (Gesamtiod ICP-OES)
+Relationswerte Makroelemente und Halogene (relative Faktoren) – Grafische Darstellung der Salinitätslinie
+Kennlinie Referenzbereich Salinitätslinie
+Salinität Messwert : Sollwert
+KH Messwert : Sollwert
+Magnesium : Salinität
+Calcium : Salinität
+Strontium: Salinität
+Kalium : Salinität
+Bor : Salinität
+Chlorid : Salinität Cl-
+Sulfat : Salinität SO4
+2-
+Chlorid : Sulfat Cl-/SO4
+2-
+Sulfat : Schwefel SO4
+2-/S
+Bromid : Fluorid Br-/F-
+Fluorid : Iod F-/I Sal. KH Mg Ca Sr K
+Referenzbereich Kennlinie
+Seite 2 von 2 04.03.2020
+1,0 - 10,0
+< 0.2
+Phosphor (ICP-OES) P 0.69 #p%# < 0.06
+0.7 #po4g%# 0,020 - 0,100
+2.12 #po4er%# 0,020 - 0,100
+Si 0,1 - 0,2
+∞ #po4gnitrat%# 90 - 110
+0.33 #po4gpo4er%# ~ 1
+4.12 #po4gi%# 0,13 - 1,67
+Dynamic Elements
+Zn 0% 3 - 8
+Vanadium V 3.01 50% 2 - 10
+Cu 0% 2 - 6
+Nickel Ni 2.01 45% 3 - 6
+Mn 0.64 366% 0,100 - 0,250
+Mo 8.56 57% 10 - 20
+Fe 0% 0,05 - 2,50
+Cr 2.14 182% 0,05 - 2,30
+Cobalt Co 0% 0,02 - 1,90
+Lithium Li 192 72% 180 - 350
+Barium Ba 15 43% 20 - 50
+Al 12.1 69% 5 - 30
+Sb 0% < 10
+Sn 0% < 10
+Beryllium Be 1000% 0,05 - 1,40
+Se 0% 0,9 - 5,5
+Ag 0% < 10
+Wolfram W 0% < 30
+La 0% 2 - 10
+Titan Ti 0% 0,5 - 3,5
+Scandium Sc 0% 0,1 - 1,0
+Zr 0% 1,0 - 2,2
+As 100% < 1
+Cadmium Cd 100% < 1
+Hg 100% < 1
+Makronährstoffe
+in mg/Liter (1 mg = 0.001 g) Nährstoffe
+gemessen Referenzbereich
+Nitrat (IC) NO3
+- n.n. #nitrat%#
+Nitrit (IC) NO2
+- n.n. #nitrit%#
+Gesamtphosphat (errechnet) PO4
+3-
+tot.
+Ortho-Phosphat (photometrisch) PO4
+3
+Silicium (ICP-OES) n.n. #si%#
+Relationswerte
+Gesamtphosphat : Nitrat
+Gesamtphosphat : Ortho-Phosphat
+Gesamtphosphat : Iod
+Physiologisch relevante Spurenstoffe und farbrelevante Mikronährstoffe
+in μg/Liter (1 μg = 0.000001 g)
+gemessen Referenzbereich
+Zink n.n.
+Kupfer n.n.
+Mangan
+Molybdän
+Eisen n.n.
+Chrom
+n.n.
+Sonstige Spurenelemente und potentielle Schadstoffe
+in μg/Liter (1 μg = 0.000001 g) Relevanzlinie
+gemessen Referenzbereich
+Aluminium
+Antimon n.n.
+Zinn n.n.
+n.n.
+Selen n.n.
+Silber n.n.
+n.n.
+Lanthan n.n.
+n.n.
+n.n.
+Zirkonium n.n.
+Arsen n.n.
+n.n.
+Quecksilber n.n.
+Messwerte vom Typ “> 24” zeigen an. daß die Konzentration oberhalb des kalibrierten Bereiches liegt und sich daher nicht definitiv bestimmen läßt. Angegeben wird in diesen
+Fällen. wieviel mindestens vorhanden ist (z.B. 24 μg/l). Abkürzungen: n.g. (nicht gemessen). n.n. (nicht nachweisbar).
+Zn V Cu Ni Mn Mo Fe Cr Co
+Ideallinie Messwerte
+NO3- NO2- P PO43-tot. PO43Ideallinie
+Li Ba Al Sb Sn Be Se Ag W La Ti Sc Zr As Cd Hg
+Relevanz Messwerte

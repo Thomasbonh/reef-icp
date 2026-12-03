@@ -1,0 +1,76 @@
+Advanced Reef Chemistry – Made in Austria 1
+Oceamo e.U.
+Schulstraße 5, A-3200 Ober-Grafendorf
+T: +43 (0) 650 2209329 E: office@oceamo.at
+UID: ATU66649246
+Analysebericht
+Analysedatum: 23.07.2022 Kunde: Oceamo
+Analysenummer: Pielach220721 Kundennummer: 0000
+Probennahme: 21.07.2022 - 16:00 Beckentyp: Pielach
+Grundparameter
+Parameter Messwert Idealwert Bewertung
+Leitfähigkeit 490,8 μS/cm μS/cm
+Alkalinität 11,09 dKH dKH
+Gesamthärte 14,393 °dH °dH
+Mengenelemente
+Parameter Messwert Idealwert Bewertung
+Calcium 71,8 mg/l mg/l
+Bor 0,016 mg/l mg/l
+Bromid 0,01 mg/l mg/l
+Chlorid 2,48 mg/l mg/l
+Kalium 1,22 mg/l mg/l
+Magnesium 18,82 mg/l mg/l
+Natrium n.n. mg/l
+Strontium 1,09 mg/l mg/l
+Sulfat 51,0 mg/l mg/l
+Ca-Mg Verhältnis 3,82 2 - 5
+Mg-K Verhältnis 15,45 2
+Spurenelemente
+Parameter Messwert Idealwert Bewertung
+Barium 37,91 μg/l μg/l
+Chrom 0,04 μg/l μg/l
+Cobalt n.n. μg/l
+Eisen 1,31 μg/l μg/l
+Fluorid 0,16 mg/l mg/l
+Iod 5,12 μg/l μg/l
+Kupfer 0,31 μg/l μg/l
+Advanced Reef Chemistry – Made in Austria 2
+Lithium 2,47 μg/l μg/l
+Mangan 2,83 μg/l μg/l
+Molybdän 1,59 μg/l μg/l
+Nickel 0,14 μg/l μg/l
+Rubidium 0,56 μg/l μg/l
+Selen 0,083 μg/l μg/l
+Vanadium 0,30 μg/l μg/l
+Zink 0,17 μg/l μg/l
+Zinn n.n. μg/l
+Cäsium n.n. μg/l
+Schadstoffe
+Parameter Messwert Idealwert Bewertung
+Aluminium 1,58 μg/l μg/l
+Bismuth n.n. μg/l
+Blei n.n. μg/l
+Quecksilber 0,044 μg/l μg/l
+Antimon 0,043 μg/l μg/l
+Titan n.n. μg/l
+Cadmium n.n. μg/l
+Uran 0,783 μg/l μg/l
+Beryllium n.n. μg/l
+Arsen 0,191 μg/l μg/l
+Lanthan n.n. μg/l
+Thallium n.n. μg/l
+Gallium n.n. μg/l
+Tellur n.n. μg/l
+Thorium n.n. μg/l
+Cer n.n. μg/l
+Ruthenium n.n. μg/l
+Nährstoffe
+Parameter Messwert Idealwert Bewertung
+Gesamtphosphor (ICP) n.n. μg/l
+Nitrat 4,33 mg/l mg/l
+Nitrit 0,015 mg/l mg/l
+Silicium 1047 μg/l μg/l
+Kein Handlungsbedarf n.n nicht nachweisbar
+Handlungsbedarf n.b Nicht bestimmt
+Advanced Reef Chemistry – Made in Austria 3
+Dringender Handlungsbedarf

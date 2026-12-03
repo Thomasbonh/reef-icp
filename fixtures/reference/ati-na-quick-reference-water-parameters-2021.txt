@@ -1,0 +1,104 @@
+Parameters and Their Roles Proper Levels When to Test
+ALKALINITY
+Stabilizes pH; Essential for coral
+health and growth
+7-10
+dkh
+1-2x
+per week
+AMMONIA
+Toxic to coral, fish and other tank
+inhabitants
+0
+parts per million
+daily
+during cycling
+1x
+per month
+CALCIUM
+Essential for coral health and growth 400 - 450
+parts per million
+1x
+per week
+MAGNESIUM
+Proper levels help keep calcium carbonate
+in solution to stabilize alkalinity; Helps
+build the skeleton of hard corals
+1250 - 1500
+parts per million
+every other
+week
+NITRATE
+Small amounts are needed for tank
+health; High levels are damaging
+to corals and can contribute to
+algae growth
+0.025 - 5.0
+parts per million
+1x
+per week
+NITRITE
+High levels are toxic to coral
+and can lead to coral death
+<0.02
+parts per million
+daily
+during cycling
+1x
+per month
+PH
+Stabilizes pH; Essential for
+coral health and growth 8.0 - 8.4 1x
+per week
+PHOSPHATE
+Small amounts needed for tank
+health; High levels can lead to the
+nusaince algae growth, loss of coral
+color or even coral death
+0.02-0.05
+parts per million
+1x
+per week
+SALINITY
+Corals need a certain water to salt
+ratio to survive
+1.024-1.026
+sg every
+water change
+1x
+per week
+TEMPERATURE
+Outside proper range can stagnate
+coral growth; lead to coral bleaching
+or even coral death
+75-78º
+fahrenheit
+every
+water change
+daily
+7x per week
+NH3
+AMMONIA
+NO2
+–
+NITRITE
+NO3
+NITRATE
+Ca
+CALCIUM
+CaCO3
+ALKALINITY
+pH
+ACIDITY
+Mg
+MAGNESIUM
+PO4
+3-
+PHOSPHATE
+NaCl
+SALINITY
+TEMPERATURE
+The purpose of this quick reference is to provide general information only. The user agrees that ATI North America and its related companies shall
+not be liable for any losses or damages related to this content and hereby agrees to hold the foregoing harmless from any such losses or damages.
+Quick Reference: Understanding Water Parameters
+(32-35 parts per thousand)

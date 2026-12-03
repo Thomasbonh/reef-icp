@@ -1,0 +1,66 @@
+﻿Benutzer: [redacted] Aquarium ID: 7138 Datum: 30.01.2019
+Analyse ID: 37009
+Messwert Wert Sollwert
+Karbonathärte: 7.49 °dKH 7.5 °dKH
+Salinität: 35.20 PSU 35 PSU
+Basiswerte Wert Ang.Idealwert Differenz Status
+Salinität (NaCl) 35.20 PSU 35.00 PSU +0.20 PSU
+Karbonathärte 7.49 °dKH 7.50 °dKH -0.01 °dKH
+Mengenelemente Wert Ang.Idealwert Differenz Status
+Chlorid 19877 mg/l 19914 mg/l -37.10 mg/l
+Natrium 11084 mg/l 11063 mg/l +20.60 mg/l
+Magnesium 1304 mg/l 1323 mg/l -18.58 mg/l
+Schwefel 920.7 mg/l 925.3 mg/l -4.60 mg/l
+Calcium 419.6 mg/l 423.4 mg/l -3.83 mg/l
+Kalium 413.4 mg/l 410.4 mg/l +3.05 mg/l
+Brom 68.38 mg/l 67.39 mg/l +0.99 mg/l
+Strontium 8.21 mg/l 8.05 mg/l +0.16 mg/l
+Bor 4.29 mg/l 4.43 mg/l -0.14 mg/l
+Fluorid 1.29 mg/l 1.31 mg/l -0.02 mg/l
+Spurenelemente Wert Ang.Idealwert Differenz Status
+Lithium 171.9 μg/l 171.0 μg/l +0.92 μg/l
+Silicium 39.46 μg/l 100.6 μg/l -61.12 μg/l
+Iod 59.24 μg/l 65.37 μg/l -6.13 μg/l
+Barium 8.13 μg/l 10.06 μg/l -1.93 μg/l
+ATI Aquaristik Inh. Elke Pritzel e.K. Herbert-Rust-Weg 14 59071 Hamm Tel. +49-(0) 2381-871012-0 E-Mail: info@atiaquaristik.com 1/4
+Benutzer: [redacted] Aquarium ID: 7138 Datum: 30.01.2019
+Analyse ID: 37009
+Molybdän 12.49 μg/l 12.07 μg/l +0.42 μg/l
+Nickel n.n 0.50 μg/l
+Mangan n.n 1.01 μg/l
+Arsen n.n 1.51 μg/l
+Beryllium n.n 0.10 μg/l
+Chrom n.n 0.50 μg/l
+Cobalt n.n 0.10 μg/l
+Eisen 27.34 μg/l 0.50 μg/l +26.84 μg/l
+Kupfer n.n 0.50 μg/l
+Selen n.n 0.50 μg/l
+Silber n.n 0.10 μg/l
+Vanadium 1.54 μg/l 1.51 μg/l +0.03 μg/l
+Zink n.n 2.01 μg/l
+Zinn n.n 0.50 μg/l
+Nährstoffe Wert Ang.Idealwert Differenz Status
+Nitrat 0.01 mg/l 2.00 mg/l -1.99 mg/l
+Phosphor n.n 15.09 μg/l
+Phosphat n.n 0.05 mg/l
+Schadstoffe Wert Ang.Idealwert Differenz Status
+Aluminium n.n 0.10 μg/l
+Antimon n.n 0.10 μg/l
+Bismut n.n 0.10 μg/l
+ATI Aquaristik Inh. Elke Pritzel e.K. Herbert-Rust-Weg 14 59071 Hamm Tel. +49-(0) 2381-871012-0 E-Mail: info@atiaquaristik.com 2/4
+Benutzer: [redacted] Aquarium ID: 7138 Datum: 30.01.2019
+Analyse ID: 37009
+Blei n.n 0.10 μg/l
+Cadmium n.n 0.20 μg/l
+Lanthan n.n n.n μg/l
+Thallium n.n 0.10 μg/l
+Titan n.n 0.10 μg/l
+Wolfram n.n n.n μg/l
+Quecksilber n.n n.n μg/l
+ATI Aquaristik Inh. Elke Pritzel e.K. Herbert-Rust-Weg 14 59071 Hamm Tel. +49-(0) 2381-871012-0 E-Mail: info@atiaquaristik.com 3/4
+Benutzer: [redacted] Aquarium ID: 7138 Datum: 30.01.2019
+Analyse ID: 37009
+Empfehlungen:
+Supplement Priorität Handlung Tagesdosis Einheit Tage
+Mangan Empfohlen Dosierung 5,00 ml 1
+ATI Aquaristik Inh. Elke Pritzel e.K. Herbert-Rust-Weg 14 59071 Hamm Tel. +49-(0) 2381-871012-0 E-Mail: info@atiaquaristik.com 4/4

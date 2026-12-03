@@ -1,0 +1,13 @@
+# Nothing in production reads these. They are the test corpus, they contain real
+# laboratory documents, and some carry an account holder's name inside the PDF. There is
+# no reason to ship them to a hosting provider.
+fixtures/
+scripts/
+docs-comparison.md
+SPEC.md
+PUBLISH-CHECKLIST.md
+
+# Test files never run on the build; the app imports src/lib/data/*.json directly.
+**/*.test.ts
+**/*.test.tsx
+vitest.config.mts

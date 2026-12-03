@@ -1,0 +1,307 @@
+{
+  "_meta": {
+    "generated": "2026-08-02",
+    "salinityPsu": 35,
+    "unit": "mg/kg of seawater; valueMgPerLitre is that value × density",
+    "coverage": "Major elements only. The Reference Composition defines the solutes that make up sea salt; it says nothing about trace elements. Those are listed under `unsourced` and must stay out of any deviation scale until a citable source is found for each."
+  },
+  "density": {
+    "kgPerLitre": 1.0233436,
+    "provenance": "computed",
+    "computedWith": "TEOS-10 equation of state, GSW Oceanographic Toolbox (Python gsw 3.6.23)",
+    "call": "gsw.rho_t_exact(SA = 35.16504 g/kg, t = 25 degC, p = 0 dbar) = 1023.3436 kg/m3",
+    "referenceSalinityPsu": 35,
+    "referenceSalinityGPerKg": 35.16504,
+    "referenceTemperatureC": 25,
+    "referencePressureDbar": 0,
+    "salinityToleragePsu": 2,
+    "why": "The Reference Composition is defined per kilogram; every laboratory reports per litre. Without this factor the deviation scale carries a systematic 2.3% bias on every major element.",
+    "whyThisTemperature": "A decision, not a detail: between 20 and 25 degC the density of standard seawater moves 0.139%, larger than the differences this file is used to measure. 25 degC is chosen because the Reference Composition itself is defined at 25 degC and 101325 Pa (TEOS-10 Table D.3), so composition and density are stated at one and the same condition.",
+    "uncertaintyPercent": 0.15,
+    "uncertaintyReason": "No laboratory states the temperature at which it reports mg/L — not ATI, not any of the other five. Every per-litre value in this file inherits roughly this much from that alone.",
+    "verification": "The same GSW run reproduced all four worked examples published at https://www.teos-10.org/pubs/gsw/html/gsw_rho_t_exact.html to twelve significant figures (1021.840173185531 at SA 34.7118 / 28.7856 degC / 10 dbar, and three others).",
+    "crossCheckAgainstAti": {
+      "note": "A watchdog, not a source. ATI setpoints (per litre) divided by the Reference Composition (per kilogram) are two independent published datasets describing the same water, so their ratio should land on the density above. Using it AS the density would be circular.",
+      "basis": [
+        "Cl",
+        "Na",
+        "Mg",
+        "Ca",
+        "K",
+        "Sr"
+      ],
+      "value": 1.02182,
+      "driftPercent": 0.149,
+      "tolerancePercent": 0.5,
+      "withinTolerance": true
+    }
+  },
+  "sources": {
+    "millero2008-teos10": {
+      "citation": "IOC, SCOR and IAPSO (2010), The international thermodynamic equation of seawater – 2010: Calculation and use of thermodynamic properties. Intergovernmental Oceanographic Commission, Manuals and Guides No. 56, UNESCO. Table D.3, which reproduces Table 4 of Millero, F. J., Feistel, R., Wright, D. G. and McDougall, T. J. (2008), \"The composition of Standard Seawater and the definition of the Reference-Composition Salinity Scale\", Deep-Sea Research I, 55, 50–72.",
+      "url": "https://www.teos-10.org/pubs/TEOS-10_Manual.pdf",
+      "retrieved": "2026-08-02",
+      "table": "Table D.3 (p. 144) and Table D.4 (p. 145)",
+      "note": "Values are for Reference-Composition seawater at 25 °C and 101325 Pa, Reference Salinity 35.16504 g/kg = 35 PSU."
+    }
+  },
+  "referenceComposition": [
+    {
+      "solute": "Na+",
+      "Mj": 22.98976928,
+      "Xj": 4188071,
+      "Wj": 0.3065958
+    },
+    {
+      "solute": "Mg2+",
+      "Mj": 24.305,
+      "Xj": 471678,
+      "Wj": 0.0365055
+    },
+    {
+      "solute": "Ca2+",
+      "Mj": 40.078,
+      "Xj": 91823,
+      "Wj": 0.0117186
+    },
+    {
+      "solute": "K+",
+      "Mj": 39.0983,
+      "Xj": 91159,
+      "Wj": 0.0113495
+    },
+    {
+      "solute": "Sr2+",
+      "Mj": 87.62,
+      "Xj": 810,
+      "Wj": 0.000226
+    },
+    {
+      "solute": "Cl-",
+      "Mj": 35.453,
+      "Xj": 4874839,
+      "Wj": 0.5503396
+    },
+    {
+      "solute": "SO42-",
+      "Mj": 96.0626,
+      "Xj": 252152,
+      "Wj": 0.0771319
+    },
+    {
+      "solute": "HCO3-",
+      "Mj": 61.01684,
+      "Xj": 15340,
+      "Wj": 0.0029805
+    },
+    {
+      "solute": "Br-",
+      "Mj": 79.904,
+      "Xj": 7520,
+      "Wj": 0.0019134
+    },
+    {
+      "solute": "CO32-",
+      "Mj": 60.0089,
+      "Xj": 2134,
+      "Wj": 0.0004078
+    },
+    {
+      "solute": "B(OH)4-",
+      "Mj": 78.8404,
+      "Xj": 900,
+      "Wj": 0.0002259
+    },
+    {
+      "solute": "F-",
+      "Mj": 18.9984032,
+      "Xj": 610,
+      "Wj": 0.0000369
+    },
+    {
+      "solute": "OH-",
+      "Mj": 17.00733,
+      "Xj": 71,
+      "Wj": 0.0000038
+    },
+    {
+      "solute": "B(OH)3",
+      "Mj": 61.833,
+      "Xj": 2807,
+      "Wj": 0.0005527
+    },
+    {
+      "solute": "CO2",
+      "Mj": 44.0095,
+      "Xj": 86,
+      "Wj": 0.0000121
+    }
+  ],
+  "byElement": {
+    "Na": {
+      "valueMgPerKg": 10781.5,
+      "valueMgPerLitre": 11033.2,
+      "unit": "mg/kg",
+      "source": "millero2008-teos10",
+      "measuredAs": [
+        "Na+"
+      ],
+      "derivation": "sum of mole fractions of Na+ × the solute molar mass ÷ sea salt molar mass 31.4038218 g/mol × Standard Ocean Reference Salinity 35.16504 g/kg"
+    },
+    "Mg": {
+      "valueMgPerKg": 1283.72,
+      "valueMgPerLitre": 1313.69,
+      "unit": "mg/kg",
+      "source": "millero2008-teos10",
+      "measuredAs": [
+        "Mg2+"
+      ],
+      "derivation": "sum of mole fractions of Mg2+ × the solute molar mass ÷ sea salt molar mass 31.4038218 g/mol × Standard Ocean Reference Salinity 35.16504 g/kg"
+    },
+    "Ca": {
+      "valueMgPerKg": 412.084,
+      "valueMgPerLitre": 421.704,
+      "unit": "mg/kg",
+      "source": "millero2008-teos10",
+      "measuredAs": [
+        "Ca2+"
+      ],
+      "derivation": "sum of mole fractions of Ca2+ × the solute molar mass ÷ sea salt molar mass 31.4038218 g/mol × Standard Ocean Reference Salinity 35.16504 g/kg"
+    },
+    "K": {
+      "valueMgPerKg": 399.104,
+      "valueMgPerLitre": 408.421,
+      "unit": "mg/kg",
+      "source": "millero2008-teos10",
+      "measuredAs": [
+        "K+"
+      ],
+      "derivation": "sum of mole fractions of K+ × the solute molar mass ÷ sea salt molar mass 31.4038218 g/mol × Standard Ocean Reference Salinity 35.16504 g/kg"
+    },
+    "Sr": {
+      "valueMgPerKg": 7.94725,
+      "valueMgPerLitre": 8.13277,
+      "unit": "mg/kg",
+      "source": "millero2008-teos10",
+      "measuredAs": [
+        "Sr2+"
+      ],
+      "derivation": "sum of mole fractions of Sr2+ × the solute molar mass ÷ sea salt molar mass 31.4038218 g/mol × Standard Ocean Reference Salinity 35.16504 g/kg"
+    },
+    "Cl": {
+      "valueMgPerKg": 19352.7,
+      "valueMgPerLitre": 19804.5,
+      "unit": "mg/kg",
+      "source": "millero2008-teos10",
+      "measuredAs": [
+        "Cl-"
+      ],
+      "derivation": "sum of mole fractions of Cl- × the solute molar mass ÷ sea salt molar mass 31.4038218 g/mol × Standard Ocean Reference Salinity 35.16504 g/kg"
+    },
+    "Br": {
+      "valueMgPerKg": 67.2845,
+      "valueMgPerLitre": 68.8552,
+      "unit": "mg/kg",
+      "source": "millero2008-teos10",
+      "measuredAs": [
+        "Br-"
+      ],
+      "derivation": "sum of mole fractions of Br- × the solute molar mass ÷ sea salt molar mass 31.4038218 g/mol × Standard Ocean Reference Salinity 35.16504 g/kg"
+    },
+    "F": {
+      "valueMgPerKg": 1.2977,
+      "valueMgPerLitre": 1.32799,
+      "unit": "mg/kg",
+      "source": "millero2008-teos10",
+      "measuredAs": [
+        "F-"
+      ],
+      "derivation": "sum of mole fractions of F- × the solute molar mass ÷ sea salt molar mass 31.4038218 g/mol × Standard Ocean Reference Salinity 35.16504 g/kg"
+    },
+    "S": {
+      "valueMgPerKg": 905.221,
+      "valueMgPerLitre": 926.352,
+      "unit": "mg/kg",
+      "source": "millero2008-teos10",
+      "measuredAs": [
+        "SO42-"
+      ],
+      "derivation": "sum of mole fractions of SO42- × atomic weight 32.06 g/mol ÷ sea salt molar mass 31.4038218 g/mol × Standard Ocean Reference Salinity 35.16504 g/kg"
+    },
+    "B": {
+      "valueMgPerKg": 4.48722,
+      "valueMgPerLitre": 4.59197,
+      "unit": "mg/kg",
+      "source": "millero2008-teos10",
+      "measuredAs": [
+        "B(OH)4-",
+        "B(OH)3"
+      ],
+      "derivation": "sum of mole fractions of B(OH)4- + B(OH)3 × atomic weight 10.81 g/mol ÷ sea salt molar mass 31.4038218 g/mol × Standard Ocean Reference Salinity 35.16504 g/kg"
+    }
+  },
+  "unsourced": [
+    "Ag",
+    "Al",
+    "As",
+    "Ba",
+    "Be",
+    "Bi",
+    "Cd",
+    "Co",
+    "Cr",
+    "Cu",
+    "Fe",
+    "Ga",
+    "Ge",
+    "Hg",
+    "I",
+    "KH",
+    "La",
+    "Li",
+    "Mn",
+    "Mo",
+    "NO3",
+    "Nb",
+    "Nd",
+    "Ni",
+    "P",
+    "PO4",
+    "Pb",
+    "Rb",
+    "Sal",
+    "Sb",
+    "Se",
+    "Si",
+    "Sn",
+    "Te",
+    "Ti",
+    "Tl",
+    "V",
+    "W",
+    "Zn",
+    "Zr"
+  ],
+  "orderOfMagnitude": {
+    "Fe": {
+      "statement": "on the order of 1 nmol/kg in the deep sea",
+      "approximateUgPerLitre": 0.057,
+      "conversion": "1 nmol/kg x 55.845 g/mol = 55.8 ng/kg = 0.0558 ug/kg; x 1.0233 kg/L = 0.057 ug/L",
+      "quote": "allowing the dissolved iron in the deep sea to exist at concentrations on the order of a nmol kg-1 (Johnson et al., 1997)",
+      "source": {
+        "citation": "Bruland, K. W. and Lohan, M. C. (2003), \"Controls of Trace Metals in Seawater\", Treatise on Geochemistry vol. 6, chapter 6.02.",
+        "url": "https://www.whoi.edu/cms/files/6.02_32043.pdf",
+        "retrieved": "2026-08-02",
+        "readDirectly": true
+      },
+      "limits": "This is open-ocean deep water. It is not a statement about coastal water, about water that has been collected, filtered, stored and bottled, or about an aquarium. The same chapter records 2-38 nmol/kg over African shelf sediments, three orders of magnitude higher, from benthic processes alone. Do not use this figure to judge any measurement without establishing that the sample is comparable.",
+      "whyItIsHere": "Two ATI reports on bottled natural seawater read 19.79 and 18.79 ug/L of iron, which is far above this figure. That comparison is recorded as an open question, not as a finding: nothing here establishes that bottled seawater should match deep open ocean, and no conclusion is drawn.",
+      "openQuestions": [
+        {
+          "question": "ATI publishes an iron setpoint of 0.5 ug/L. That is about 9x the 0.057 ug/L above. Fauna Marin publishes 0.1-0.2 ug/L, which brackets it within a factor of 4. Triton caps at 1 ug/L.",
+          "whyItIsNotAConclusion": "The same reservations apply as to the figure itself: deep open ocean is not aquarium water, not coastal water, and not bottled water, and the same chapter records 2-38 nmol/kg over shelf sediments. A reef aquarium is also not expected to hold open-ocean trace metal levels in the first place. The ratio is recorded because it is arithmetic on two published numbers, not because it means anything yet."
+        }
+      ]
+    }
+  }
+}

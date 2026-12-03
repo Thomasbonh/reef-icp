@@ -1,0 +1,752 @@
+[
+  {
+    "symbol": "KH",
+    "group": "Base elements",
+    "unit": "°dKH",
+    "labels": {
+      "en": "Carbonate hardness",
+      "de": "Karbonathärte",
+      "fr": "Dureté carbonatée",
+      "es": "Carbonate hardness",
+      "it": "Carbonate hardness",
+      "cn": "Carbonate hardness"
+    },
+    "detectionLimitSample": null,
+    "detectionLimitOsmosis": null
+  },
+  {
+    "symbol": "Sal. total",
+    "group": "Base elements",
+    "unit": "PSU",
+    "labels": {
+      "en": "Salinity",
+      "de": "Salinität",
+      "fr": "Salinité",
+      "es": "Salinity",
+      "it": "Salinity",
+      "cn": "Salinity"
+    },
+    "detectionLimitSample": null,
+    "detectionLimitOsmosis": null
+  },
+  {
+    "symbol": "B",
+    "group": "Major elements",
+    "unit": "mg/l",
+    "labels": {
+      "en": "Boron",
+      "de": "Bor",
+      "fr": "Bore",
+      "es": "Boron",
+      "it": "Boron",
+      "cn": "Boron"
+    },
+    "detectionLimitSample": null,
+    "detectionLimitOsmosis": null
+  },
+  {
+    "symbol": "Br",
+    "group": "Major elements",
+    "unit": "mg/l",
+    "labels": {
+      "en": "Bromine",
+      "de": "Brom",
+      "fr": "Brome",
+      "es": "Bromine",
+      "it": "Bromine",
+      "cn": "Bromine"
+    },
+    "detectionLimitSample": null,
+    "detectionLimitOsmosis": null
+  },
+  {
+    "symbol": "Ca",
+    "group": "Major elements",
+    "unit": "mg/l",
+    "labels": {
+      "en": "Calcium",
+      "de": "Calcium",
+      "fr": "Calcium",
+      "es": "Calcium",
+      "it": "Calcium",
+      "cn": "Calcium"
+    },
+    "detectionLimitSample": null,
+    "detectionLimitOsmosis": null
+  },
+  {
+    "symbol": "Cl",
+    "group": "Major elements",
+    "unit": "mg/l",
+    "labels": {
+      "en": "Chloride",
+      "de": "Chlorid",
+      "fr": "Chlorure",
+      "es": "Chloride",
+      "it": "Chloride",
+      "cn": "Chloride"
+    },
+    "detectionLimitSample": null,
+    "detectionLimitOsmosis": null
+  },
+  {
+    "symbol": "F",
+    "group": "Major elements",
+    "unit": "mg/l",
+    "labels": {
+      "en": "Fluorine",
+      "de": "Fluorid",
+      "fr": "Fluorure",
+      "es": "Fluorid",
+      "it": "Fluorid",
+      "cn": "Fluorid"
+    },
+    "detectionLimitSample": null,
+    "detectionLimitOsmosis": null
+  },
+  {
+    "symbol": "K",
+    "group": "Major elements",
+    "unit": "mg/l",
+    "labels": {
+      "en": "Potassium",
+      "de": "Kalium",
+      "fr": "Potassium",
+      "es": "Potassium",
+      "it": "Potassium",
+      "cn": "Potassium"
+    },
+    "detectionLimitSample": null,
+    "detectionLimitOsmosis": null
+  },
+  {
+    "symbol": "Mg",
+    "group": "Major elements",
+    "unit": "mg/l",
+    "labels": {
+      "en": "Magnesium",
+      "de": "Magnesium",
+      "fr": "Magnésium",
+      "es": "Magnesium",
+      "it": "Magnesium",
+      "cn": "Magnesium"
+    },
+    "detectionLimitSample": null,
+    "detectionLimitOsmosis": null
+  },
+  {
+    "symbol": "Na",
+    "group": "Major elements",
+    "unit": "mg/l",
+    "labels": {
+      "en": "Sodium",
+      "de": "Natrium",
+      "fr": "Sodium",
+      "es": "Sodium",
+      "it": "Sodium",
+      "cn": "Sodium"
+    },
+    "detectionLimitSample": null,
+    "detectionLimitOsmosis": null
+  },
+  {
+    "symbol": "S",
+    "group": "Major elements",
+    "unit": "mg/l",
+    "labels": {
+      "en": "Sulfur",
+      "de": "Schwefel",
+      "fr": "Soufre",
+      "es": "Sulfur",
+      "it": "Sulfur",
+      "cn": "Sulfur"
+    },
+    "detectionLimitSample": null,
+    "detectionLimitOsmosis": null
+  },
+  {
+    "symbol": "Sr",
+    "group": "Major elements",
+    "unit": "mg/l",
+    "labels": {
+      "en": "Strontium",
+      "de": "Strontium",
+      "fr": "Strontium",
+      "es": "Strontium",
+      "it": "Strontium",
+      "cn": "Strontium"
+    },
+    "detectionLimitSample": null,
+    "detectionLimitOsmosis": null
+  },
+  {
+    "symbol": "Ag",
+    "group": "Minor elements",
+    "unit": "µg/l",
+    "labels": {
+      "en": "Silver",
+      "de": "Silber",
+      "fr": "Argent",
+      "es": "Silver",
+      "it": "Silver",
+      "cn": "Silver"
+    },
+    "detectionLimitSample": 0.02,
+    "detectionLimitOsmosis": null
+  },
+  {
+    "symbol": "As",
+    "group": "Minor elements",
+    "unit": "µg/l",
+    "labels": {
+      "en": "Arsenic",
+      "de": "Arsen",
+      "fr": "Arsenic",
+      "es": "Arsenic",
+      "it": "Arsenic",
+      "cn": "Arsenic"
+    },
+    "detectionLimitSample": 0.05,
+    "detectionLimitOsmosis": null
+  },
+  {
+    "symbol": "Ba",
+    "group": "Minor elements",
+    "unit": "µg/l",
+    "labels": {
+      "en": "Barium",
+      "de": "Barium",
+      "fr": "Baryum",
+      "es": "Barium",
+      "it": "Barium",
+      "cn": "Barium"
+    },
+    "detectionLimitSample": 0.25,
+    "detectionLimitOsmosis": null
+  },
+  {
+    "symbol": "Be",
+    "group": "Minor elements",
+    "unit": "µg/l",
+    "labels": {
+      "en": "Beryllium",
+      "de": "Beryllium",
+      "fr": "Béryllium",
+      "es": "Beryllium",
+      "it": "Beryllium",
+      "cn": "Beryllium"
+    },
+    "detectionLimitSample": 0.001,
+    "detectionLimitOsmosis": null
+  },
+  {
+    "symbol": "Co",
+    "group": "Minor elements",
+    "unit": "µg/l",
+    "labels": {
+      "en": "Cobalt",
+      "de": "Cobalt",
+      "fr": "Cobalt",
+      "es": "Cobalt",
+      "it": "Cobalt",
+      "cn": "Cobalt"
+    },
+    "detectionLimitSample": 0.03,
+    "detectionLimitOsmosis": null
+  },
+  {
+    "symbol": "Cr",
+    "group": "Minor elements",
+    "unit": "µg/l",
+    "labels": {
+      "en": "Chrome",
+      "de": "Chrom",
+      "fr": "Chrome",
+      "es": "Chrome",
+      "it": "Chrome",
+      "cn": "Chrome"
+    },
+    "detectionLimitSample": 0.08,
+    "detectionLimitOsmosis": null
+  },
+  {
+    "symbol": "Cu",
+    "group": "Minor elements",
+    "unit": "µg/l",
+    "labels": {
+      "en": "Copper",
+      "de": "Kupfer",
+      "fr": "Cuivre",
+      "es": "Copper",
+      "it": "Copper",
+      "cn": "Copper"
+    },
+    "detectionLimitSample": 0.07,
+    "detectionLimitOsmosis": null
+  },
+  {
+    "symbol": "Fe",
+    "group": "Minor elements",
+    "unit": "µg/l",
+    "labels": {
+      "en": "Iron",
+      "de": "Eisen",
+      "fr": "Fer",
+      "es": "Iron",
+      "it": "Iron",
+      "cn": "Iron"
+    },
+    "detectionLimitSample": 0.2,
+    "detectionLimitOsmosis": null
+  },
+  {
+    "symbol": "I",
+    "group": "Minor elements",
+    "unit": "µg/l",
+    "labels": {
+      "en": "Iodine",
+      "de": "Jod",
+      "fr": "Iode",
+      "es": "Iodine",
+      "it": "Iodine",
+      "cn": "Iodine"
+    },
+    "detectionLimitSample": null,
+    "detectionLimitOsmosis": null
+  },
+  {
+    "symbol": "Li",
+    "group": "Minor elements",
+    "unit": "µg/l",
+    "labels": {
+      "en": "Lithium",
+      "de": "Lithium",
+      "fr": "Lithium",
+      "es": "Lithium",
+      "it": "Lithium",
+      "cn": "Lithium"
+    },
+    "detectionLimitSample": null,
+    "detectionLimitOsmosis": null
+  },
+  {
+    "symbol": "Mn",
+    "group": "Minor elements",
+    "unit": "µg/l",
+    "labels": {
+      "en": "Manganese",
+      "de": "Mangan",
+      "fr": "Manganèse",
+      "es": "Manganese",
+      "it": "Manganese",
+      "cn": "Manganese"
+    },
+    "detectionLimitSample": 0.02,
+    "detectionLimitOsmosis": null
+  },
+  {
+    "symbol": "Mo",
+    "group": "Minor elements",
+    "unit": "µg/l",
+    "labels": {
+      "en": "Molybdenum",
+      "de": "Molybdän",
+      "fr": "Molybdène",
+      "es": "Molybdenum",
+      "it": "Molybdenum",
+      "cn": "Molybdenum"
+    },
+    "detectionLimitSample": 0.05,
+    "detectionLimitOsmosis": null
+  },
+  {
+    "symbol": "Ni",
+    "group": "Minor elements",
+    "unit": "µg/l",
+    "labels": {
+      "en": "Nickel",
+      "de": "Nickel",
+      "fr": "Nickel",
+      "es": "Nickel",
+      "it": "Nickel",
+      "cn": "Nickel"
+    },
+    "detectionLimitSample": 0.15,
+    "detectionLimitOsmosis": null
+  },
+  {
+    "symbol": "Rb",
+    "group": "Minor elements",
+    "unit": "µg/l",
+    "labels": {
+      "en": "Rubidium",
+      "de": "Rubidium",
+      "fr": "Rubidium",
+      "es": "Rubidio",
+      "it": "Rubidio",
+      "cn": "铷"
+    },
+    "detectionLimitSample": 0.1,
+    "detectionLimitOsmosis": null
+  },
+  {
+    "symbol": "Se",
+    "group": "Minor elements",
+    "unit": "µg/l",
+    "labels": {
+      "en": "Selenium",
+      "de": "Selen",
+      "fr": "Sélénium",
+      "es": "Selenium",
+      "it": "Selenium",
+      "cn": "Selenium"
+    },
+    "detectionLimitSample": 0.2,
+    "detectionLimitOsmosis": null
+  },
+  {
+    "symbol": "Si",
+    "group": "Minor elements",
+    "unit": "µg/l",
+    "labels": {
+      "en": "Silicon",
+      "de": "Silicium",
+      "fr": "Silicium",
+      "es": "Silicon",
+      "it": "Silicon",
+      "cn": "Silicon"
+    },
+    "detectionLimitSample": null,
+    "detectionLimitOsmosis": null
+  },
+  {
+    "symbol": "Sn",
+    "group": "Minor elements",
+    "unit": "µg/l",
+    "labels": {
+      "en": "Tin",
+      "de": "Zinn",
+      "fr": "Étain",
+      "es": "Tin",
+      "it": "Tin",
+      "cn": "Tin"
+    },
+    "detectionLimitSample": 0.07,
+    "detectionLimitOsmosis": null
+  },
+  {
+    "symbol": "V",
+    "group": "Minor elements",
+    "unit": "µg/l",
+    "labels": {
+      "en": "Vanadium",
+      "de": "Vanadium",
+      "fr": "Vanadium",
+      "es": "Vanadium",
+      "it": "Vanadium",
+      "cn": "Vanadium"
+    },
+    "detectionLimitSample": 0.05,
+    "detectionLimitOsmosis": null
+  },
+  {
+    "symbol": "Zn",
+    "group": "Minor elements",
+    "unit": "µg/l",
+    "labels": {
+      "en": "Zinc",
+      "de": "Zink",
+      "fr": "Zinc",
+      "es": "Zinc",
+      "it": "Zinc",
+      "cn": "Zinc"
+    },
+    "detectionLimitSample": 0.25,
+    "detectionLimitOsmosis": null
+  },
+  {
+    "symbol": "NO3",
+    "group": "Nutrients",
+    "unit": "mg/l",
+    "labels": {
+      "en": "Nitrate",
+      "de": "Nitrat",
+      "fr": "Nitrate",
+      "es": "Nitrate",
+      "it": "Nitrate",
+      "cn": "Nitrate"
+    },
+    "detectionLimitSample": null,
+    "detectionLimitOsmosis": null
+  },
+  {
+    "symbol": "P",
+    "group": "Nutrients",
+    "unit": "µg/l",
+    "labels": {
+      "en": "Phosphorus",
+      "de": "Phosphor",
+      "fr": "Phosphore",
+      "es": "Phosphorus",
+      "it": "Phosphorus",
+      "cn": "Phosphorus"
+    },
+    "detectionLimitSample": null,
+    "detectionLimitOsmosis": null
+  },
+  {
+    "symbol": "PO4",
+    "group": "Nutrients",
+    "unit": "mg/l",
+    "labels": {
+      "en": "Phosphate",
+      "de": "Phosphat",
+      "fr": "Phosphate",
+      "es": "Phosphate",
+      "it": "Phosphate",
+      "cn": "Phosphate"
+    },
+    "detectionLimitSample": null,
+    "detectionLimitOsmosis": null
+  },
+  {
+    "symbol": "Al.",
+    "group": "Pollutants",
+    "unit": "µg/l",
+    "labels": {
+      "en": "Aluminium",
+      "de": "Aluminium",
+      "fr": "Aluminium",
+      "es": "Aluminium",
+      "it": "Aluminium",
+      "cn": "Aluminium"
+    },
+    "detectionLimitSample": 0.07,
+    "detectionLimitOsmosis": null
+  },
+  {
+    "symbol": "Bi",
+    "group": "Pollutants",
+    "unit": "µg/l",
+    "labels": {
+      "en": "Bismuth",
+      "de": "Bismut",
+      "fr": "Bismuth",
+      "es": "Bismuth",
+      "it": "Bismuth",
+      "cn": "Bismuth"
+    },
+    "detectionLimitSample": 0.015,
+    "detectionLimitOsmosis": null
+  },
+  {
+    "symbol": "Cd",
+    "group": "Pollutants",
+    "unit": "µg/l",
+    "labels": {
+      "en": "Cadmium",
+      "de": "Cadmium",
+      "fr": "Cadmium",
+      "es": "Cadmium",
+      "it": "Cadmium",
+      "cn": "Cadmium"
+    },
+    "detectionLimitSample": 0.05,
+    "detectionLimitOsmosis": null
+  },
+  {
+    "symbol": "Ga",
+    "group": "Pollutants",
+    "unit": "µg/l",
+    "labels": {
+      "en": "Gallium",
+      "de": "Gallium",
+      "fr": "Gallium",
+      "es": "Galio",
+      "it": "Gallio",
+      "cn": "镓"
+    },
+    "detectionLimitSample": 0.001,
+    "detectionLimitOsmosis": null
+  },
+  {
+    "symbol": "Ge",
+    "group": "Pollutants",
+    "unit": "µg/l",
+    "labels": {
+      "en": "Germanium",
+      "de": "Germanium",
+      "fr": "Germanium",
+      "es": "Germanio",
+      "it": "Germanio",
+      "cn": "锗"
+    },
+    "detectionLimitSample": 0.001,
+    "detectionLimitOsmosis": null
+  },
+  {
+    "symbol": "Hg",
+    "group": "Pollutants",
+    "unit": "µg/l",
+    "labels": {
+      "en": "Mercury",
+      "de": "Quecksilber",
+      "fr": "Mercure",
+      "es": "Mercury",
+      "it": "Mercury",
+      "cn": "Mercury"
+    },
+    "detectionLimitSample": 0.07,
+    "detectionLimitOsmosis": null
+  },
+  {
+    "symbol": "La.",
+    "group": "Pollutants",
+    "unit": "µg/l",
+    "labels": {
+      "en": "Lanthanum",
+      "de": "Lanthan",
+      "fr": "Lanthane",
+      "es": "Lanthanum",
+      "it": "Lanthanum",
+      "cn": "Lanthanum"
+    },
+    "detectionLimitSample": 0.01,
+    "detectionLimitOsmosis": null
+  },
+  {
+    "symbol": "Nb",
+    "group": "Pollutants",
+    "unit": "µg/l",
+    "labels": {
+      "en": "Niobium",
+      "de": "Niob",
+      "fr": "Niobium",
+      "es": "Niobio",
+      "it": "Niobio",
+      "cn": "铌"
+    },
+    "detectionLimitSample": 0.07,
+    "detectionLimitOsmosis": null
+  },
+  {
+    "symbol": "Nd",
+    "group": "Pollutants",
+    "unit": "µg/l",
+    "labels": {
+      "en": "Neodym",
+      "de": "Neodym",
+      "fr": "Néodyme",
+      "es": "Neodimio",
+      "it": "Neodimio",
+      "cn": "钕"
+    },
+    "detectionLimitSample": 0.05,
+    "detectionLimitOsmosis": null
+  },
+  {
+    "symbol": "Pb",
+    "group": "Pollutants",
+    "unit": "µg/l",
+    "labels": {
+      "en": "Lead",
+      "de": "Blei",
+      "fr": "Plomb",
+      "es": "Lead",
+      "it": "Lead",
+      "cn": "Lead"
+    },
+    "detectionLimitSample": 0.02,
+    "detectionLimitOsmosis": null
+  },
+  {
+    "symbol": "Sb",
+    "group": "Pollutants",
+    "unit": "µg/l",
+    "labels": {
+      "en": "Antimony",
+      "de": "Antimon",
+      "fr": "Antimoine",
+      "es": "Antimony",
+      "it": "Antimony",
+      "cn": "Antimony"
+    },
+    "detectionLimitSample": 0.2,
+    "detectionLimitOsmosis": null
+  },
+  {
+    "symbol": "Te",
+    "group": "Pollutants",
+    "unit": "µg/l",
+    "labels": {
+      "en": "Tellur",
+      "de": "Tellur",
+      "fr": "Tellure",
+      "es": "Telurio",
+      "it": "Tellurio",
+      "cn": "碲"
+    },
+    "detectionLimitSample": 0.001,
+    "detectionLimitOsmosis": null
+  },
+  {
+    "symbol": "Ti",
+    "group": "Pollutants",
+    "unit": "µg/l",
+    "labels": {
+      "en": "Titanium",
+      "de": "Titan",
+      "fr": "Titane",
+      "es": "Titanium",
+      "it": "Titanium",
+      "cn": "Titanium"
+    },
+    "detectionLimitSample": 0.2,
+    "detectionLimitOsmosis": null
+  },
+  {
+    "symbol": "Tl",
+    "group": "Pollutants",
+    "unit": "µg/l",
+    "labels": {
+      "en": "Thallium",
+      "de": "Thallium",
+      "fr": "Thallium",
+      "es": "Thallium",
+      "it": "Thallium",
+      "cn": "Thallium"
+    },
+    "detectionLimitSample": 0.02,
+    "detectionLimitOsmosis": null
+  },
+  {
+    "symbol": "W",
+    "group": "Pollutants",
+    "unit": "µg/l",
+    "labels": {
+      "en": "Tungsten",
+      "de": "Wolfram",
+      "fr": "Tungstène",
+      "es": "Tungsten",
+      "it": "Tungsten",
+      "cn": "Tungsten"
+    },
+    "detectionLimitSample": 0.02,
+    "detectionLimitOsmosis": null
+  },
+  {
+    "symbol": "Zr",
+    "group": "Pollutants",
+    "unit": "µg/l",
+    "labels": {
+      "en": "Zirconium",
+      "de": "Zirkonium",
+      "fr": "Zirconium",
+      "es": "Circonio",
+      "it": "Zirconio",
+      "cn": "锆"
+    },
+    "detectionLimitSample": 0.075,
+    "detectionLimitOsmosis": null
+  }
+]

@@ -1,0 +1,1714 @@
+{
+  "_generated": "scripts/extract-oceamo-precision.mjs — do not edit by hand",
+  "_title": "Oceamo Seawater ICP-MS, Control Sample and CRM accuracy/precision data 2023",
+  "_source": {
+    "url": "https://www.reef2reef.com/threads/what-three-icp-labs-publish-as-reference-ranges-and-what-none-of-them-publish.1166330/post-14471509",
+    "retrieved": "2026-08-05",
+    "readDirectly": true,
+    "obtainedVia": "PDF supplied by the user. reef2reef.com returns HTTP 403 to script clients, so the file could not be fetched here; it was parsed locally once and is NOT committed to this repository.",
+    "pdfInRepo": false,
+    "pages": 49
+  },
+  "_dispersionType": "unspecified",
+  "_dispersionTypeNote": "The document writes \"mean (±X)%\" without saying whether X is a standard deviation, a standard error or a range. No confidence interval may be derived from these figures.",
+  "_accuracyIsRecovery": "accuracyPercent is recovery against a known value. Distance from 100 is a systematic bias, a different quantity from dispersionPercent and never interchangeable with it.",
+  "parameters": [
+    {
+      "symbol": "Al",
+      "name": "Aluminium",
+      "method": "ICP-MS",
+      "family": "icp",
+      "levels": [
+        {
+          "levelValue": 5,
+          "levelUnit": "ppb",
+          "accuracyPercent": 90.1,
+          "dispersionPercent": 8.73,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 25,
+          "levelUnit": "ppb",
+          "accuracyPercent": 94.4,
+          "dispersionPercent": 2.41,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 50,
+          "levelUnit": "ppb",
+          "accuracyPercent": 94.51,
+          "dispersionPercent": 2.45,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        }
+      ]
+    },
+    {
+      "symbol": "As",
+      "name": "Arsenic",
+      "method": "ICP-MS",
+      "family": "icp",
+      "levels": [
+        {
+          "levelValue": 1,
+          "levelUnit": "ppb",
+          "accuracyPercent": 109.17,
+          "dispersionPercent": 5.37,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 5,
+          "levelUnit": "ppb",
+          "accuracyPercent": 105.9,
+          "dispersionPercent": 4.19,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 10,
+          "levelUnit": "ppb",
+          "accuracyPercent": 106.55,
+          "dispersionPercent": 3.66,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 1.9,
+          "levelUnit": "ppb",
+          "accuracyPercent": 103.89,
+          "dispersionPercent": 6.77,
+          "measurements": 18,
+          "timeSpan": "on 18 consecutive days, CRM data",
+          "materialType": "certified reference material"
+        }
+      ]
+    },
+    {
+      "symbol": "B",
+      "name": "Boron",
+      "method": "ICP-MS",
+      "family": "icp",
+      "levels": [
+        {
+          "levelValue": 2,
+          "levelUnit": "ppm",
+          "accuracyPercent": 97.45,
+          "dispersionPercent": 5.78,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 6,
+          "levelUnit": "ppm",
+          "accuracyPercent": 96.89,
+          "dispersionPercent": 5.05,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        }
+      ]
+    },
+    {
+      "symbol": "Ba",
+      "name": "Barium",
+      "method": "ICP-MS",
+      "family": "icp",
+      "levels": [
+        {
+          "levelValue": 10,
+          "levelUnit": "ppb",
+          "accuracyPercent": 98.76,
+          "dispersionPercent": 4.4,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 50,
+          "levelUnit": "ppb",
+          "accuracyPercent": 101.01,
+          "dispersionPercent": 2.34,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 100,
+          "levelUnit": "ppb",
+          "accuracyPercent": 101.56,
+          "dispersionPercent": 1.77,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        }
+      ]
+    },
+    {
+      "symbol": "Be",
+      "name": "Beryllium",
+      "method": "ICP-MS",
+      "family": "icp",
+      "levels": [
+        {
+          "levelValue": 1,
+          "levelUnit": "ppb",
+          "accuracyPercent": 113.36,
+          "dispersionPercent": 7.81,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 5,
+          "levelUnit": "ppb",
+          "accuracyPercent": 111.45,
+          "dispersionPercent": 4.33,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 10,
+          "levelUnit": "ppb",
+          "accuracyPercent": 110.37,
+          "dispersionPercent": 4.42,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        }
+      ]
+    },
+    {
+      "symbol": "Bi",
+      "name": "Bismuth",
+      "method": "ICP-MS",
+      "family": "icp",
+      "levels": [
+        {
+          "levelValue": 1,
+          "levelUnit": "ppb",
+          "accuracyPercent": 86.92,
+          "dispersionPercent": 3.29,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 5,
+          "levelUnit": "ppb",
+          "accuracyPercent": 87.92,
+          "dispersionPercent": 1.78,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 10,
+          "levelUnit": "ppb",
+          "accuracyPercent": 87.96,
+          "dispersionPercent": 0.89,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        }
+      ]
+    },
+    {
+      "symbol": "Br",
+      "name": "Bromide",
+      "method": "Anion IC",
+      "family": "ion-chromatography",
+      "levels": [
+        {
+          "levelValue": 30,
+          "levelUnit": "ppm",
+          "accuracyPercent": 97.91,
+          "dispersionPercent": 2.21,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 60,
+          "levelUnit": "ppm",
+          "accuracyPercent": 98.7,
+          "dispersionPercent": 1.43,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 110,
+          "levelUnit": "ppm",
+          "accuracyPercent": 98.73,
+          "dispersionPercent": 1.81,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        }
+      ]
+    },
+    {
+      "symbol": "Ca",
+      "name": "Calcium",
+      "method": "Cation IC",
+      "family": "ion-chromatography",
+      "levels": [
+        {
+          "levelValue": 350,
+          "levelUnit": "ppm",
+          "accuracyPercent": 99.13,
+          "dispersionPercent": 0.43,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 400,
+          "levelUnit": "ppm",
+          "accuracyPercent": 99.1,
+          "dispersionPercent": 0.74,
+          "measurements": 23,
+          "timeSpan": "on 23 consecutive days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 550,
+          "levelUnit": "ppm",
+          "accuracyPercent": 99.69,
+          "dispersionPercent": 0.41,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        }
+      ]
+    },
+    {
+      "symbol": "Cd",
+      "name": "Cadmium",
+      "method": "ICP-MS",
+      "family": "icp",
+      "levels": [
+        {
+          "levelValue": 1,
+          "levelUnit": "ppb",
+          "accuracyPercent": 93.78,
+          "dispersionPercent": 8.38,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 5,
+          "levelUnit": "ppb",
+          "accuracyPercent": 95.94,
+          "dispersionPercent": 3.86,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 10,
+          "levelUnit": "ppb",
+          "accuracyPercent": 95.38,
+          "dispersionPercent": 3.75,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 0.094,
+          "levelUnit": "ppb",
+          "accuracyPercent": 110.63,
+          "dispersionPercent": 26.85,
+          "measurements": 18,
+          "timeSpan": "on 18 consecutive days, CRM data",
+          "materialType": "certified reference material"
+        }
+      ]
+    },
+    {
+      "symbol": "Ce",
+      "name": "Cerium",
+      "method": "ICP-MS",
+      "family": "icp",
+      "levels": [
+        {
+          "levelValue": 1,
+          "levelUnit": "ppb",
+          "accuracyPercent": 101.63,
+          "dispersionPercent": 2.1,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 5,
+          "levelUnit": "ppb",
+          "accuracyPercent": 101.29,
+          "dispersionPercent": 1.39,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 10,
+          "levelUnit": "ppb",
+          "accuracyPercent": 101.82,
+          "dispersionPercent": 2.41,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        }
+      ]
+    },
+    {
+      "symbol": "Co",
+      "name": "Cobalt",
+      "method": "ICP-MS",
+      "family": "icp",
+      "levels": [
+        {
+          "levelValue": 1,
+          "levelUnit": "ppb",
+          "accuracyPercent": 95.61,
+          "dispersionPercent": 3.69,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 5,
+          "levelUnit": "ppb",
+          "accuracyPercent": 95.82,
+          "dispersionPercent": 1.48,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 10,
+          "levelUnit": "ppb",
+          "accuracyPercent": 96.35,
+          "dispersionPercent": 1.31,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 0.074,
+          "levelUnit": "ppb",
+          "accuracyPercent": 94.97,
+          "dispersionPercent": 9.35,
+          "measurements": 18,
+          "timeSpan": "on 18 consecutive days, CRM data",
+          "materialType": "certified reference material"
+        }
+      ]
+    },
+    {
+      "symbol": "Cr",
+      "name": "Chromium",
+      "method": "ICP-MS",
+      "family": "icp",
+      "levels": [
+        {
+          "levelValue": 1,
+          "levelUnit": "ppb",
+          "accuracyPercent": 112.23,
+          "dispersionPercent": 8.76,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 5,
+          "levelUnit": "ppb",
+          "accuracyPercent": 95.64,
+          "dispersionPercent": 2.95,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 10,
+          "levelUnit": "ppb",
+          "accuracyPercent": 94.42,
+          "dispersionPercent": 1.87,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        }
+      ]
+    },
+    {
+      "symbol": "Cs",
+      "name": "Caesium",
+      "method": "ICP-MS",
+      "family": "icp",
+      "levels": [
+        {
+          "levelValue": 1,
+          "levelUnit": "ppb",
+          "accuracyPercent": 99.28,
+          "dispersionPercent": 2.04,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 5,
+          "levelUnit": "ppb",
+          "accuracyPercent": 99.61,
+          "dispersionPercent": 0.92,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 10,
+          "levelUnit": "ppb",
+          "accuracyPercent": 100.02,
+          "dispersionPercent": 0.52,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        }
+      ]
+    },
+    {
+      "symbol": "Cu",
+      "name": "Copper",
+      "method": "ICP-MS",
+      "family": "icp",
+      "levels": [
+        {
+          "levelValue": 1,
+          "levelUnit": "ppb",
+          "accuracyPercent": 108.33,
+          "dispersionPercent": 2.62,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 5,
+          "levelUnit": "ppb",
+          "accuracyPercent": 103.7,
+          "dispersionPercent": 5.87,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 10,
+          "levelUnit": "ppb",
+          "accuracyPercent": 95.62,
+          "dispersionPercent": 2.72,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 0.87,
+          "levelUnit": "ppb",
+          "accuracyPercent": 109.28,
+          "dispersionPercent": 13.3,
+          "measurements": 18,
+          "timeSpan": "on 18 consecutive days, CRM data",
+          "materialType": "certified reference material"
+        }
+      ]
+    },
+    {
+      "symbol": "F",
+      "name": "Fluoride",
+      "method": "Anion IC",
+      "family": "ion-chromatography",
+      "levels": [
+        {
+          "levelValue": 0.3,
+          "levelUnit": "ppm",
+          "accuracyPercent": 97.06,
+          "dispersionPercent": 9.32,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 1,
+          "levelUnit": "ppm",
+          "accuracyPercent": 95.6,
+          "dispersionPercent": 3.8,
+          "measurements": 23,
+          "timeSpan": "on 23 consecutive days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 3,
+          "levelUnit": "ppm",
+          "accuracyPercent": 96.87,
+          "dispersionPercent": 2.81,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        }
+      ]
+    },
+    {
+      "symbol": "Fe",
+      "name": "Iron",
+      "method": "ICP-MS",
+      "family": "icp",
+      "levels": [
+        {
+          "levelValue": 1,
+          "levelUnit": "ppb",
+          "accuracyPercent": 93.25,
+          "dispersionPercent": 8.33,
+          "measurements": 6,
+          "timeSpan": "split over 2 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 5,
+          "levelUnit": "ppb",
+          "accuracyPercent": 102.24,
+          "dispersionPercent": 2.48,
+          "measurements": 6,
+          "timeSpan": "split over 2 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 10,
+          "levelUnit": "ppb",
+          "accuracyPercent": 98.28,
+          "dispersionPercent": 1.06,
+          "measurements": 6,
+          "timeSpan": "split over 2 days",
+          "materialType": "control sample"
+        }
+      ]
+    },
+    {
+      "symbol": "Ga",
+      "name": "Gallium",
+      "method": "ICP-MS",
+      "family": "icp",
+      "levels": [
+        {
+          "levelValue": 1,
+          "levelUnit": "ppb",
+          "accuracyPercent": 93.24,
+          "dispersionPercent": 11.77,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 5,
+          "levelUnit": "ppb",
+          "accuracyPercent": 97.28,
+          "dispersionPercent": 4.39,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 10,
+          "levelUnit": "ppb",
+          "accuracyPercent": 99.2,
+          "dispersionPercent": 4.07,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        }
+      ]
+    },
+    {
+      "symbol": "Hg",
+      "name": "Mercury",
+      "method": "ICP-MS",
+      "family": "icp",
+      "levels": [
+        {
+          "levelValue": 1,
+          "levelUnit": "ppb",
+          "accuracyPercent": 103.85,
+          "dispersionPercent": 7.88,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 5,
+          "levelUnit": "ppb",
+          "accuracyPercent": 93.9,
+          "dispersionPercent": 3.23,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 10,
+          "levelUnit": "ppb",
+          "accuracyPercent": 92.41,
+          "dispersionPercent": 2.24,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        }
+      ]
+    },
+    {
+      "symbol": "I",
+      "name": "Iodine",
+      "method": "ICP-MS",
+      "family": "icp",
+      "levels": [
+        {
+          "levelValue": 10,
+          "levelUnit": "ppb",
+          "accuracyPercent": 84.89,
+          "dispersionPercent": 10.19,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 100,
+          "levelUnit": "ppb",
+          "accuracyPercent": 97.76,
+          "dispersionPercent": 1.48,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        }
+      ]
+    },
+    {
+      "symbol": "K",
+      "name": "Potassium",
+      "method": "Cation IC",
+      "family": "ion-chromatography",
+      "levels": [
+        {
+          "levelValue": 300,
+          "levelUnit": "ppm",
+          "accuracyPercent": 98.08,
+          "dispersionPercent": 0.3,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 400,
+          "levelUnit": "ppm",
+          "accuracyPercent": 99.61,
+          "dispersionPercent": 0.95,
+          "measurements": 23,
+          "timeSpan": "on 23 consecutive days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 500,
+          "levelUnit": "ppm",
+          "accuracyPercent": 99.64,
+          "dispersionPercent": 0.39,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        }
+      ]
+    },
+    {
+      "symbol": "KH",
+      "name": "Alkalinity",
+      "method": "automated acid/base titration",
+      "family": "titration",
+      "levels": [
+        {
+          "levelValue": 7,
+          "levelUnit": "dKH",
+          "accuracyPercent": 100.27,
+          "dispersionPercent": 0.47,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 10,
+          "levelUnit": "dKH",
+          "accuracyPercent": 100.19,
+          "dispersionPercent": 0.52,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        }
+      ]
+    },
+    {
+      "symbol": "La",
+      "name": "Lanthanum",
+      "method": "ICP-MS",
+      "family": "icp",
+      "levels": [
+        {
+          "levelValue": 1,
+          "levelUnit": "ppb",
+          "accuracyPercent": 105.29,
+          "dispersionPercent": 3.76,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 5,
+          "levelUnit": "ppb",
+          "accuracyPercent": 103.16,
+          "dispersionPercent": 2.11,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 10,
+          "levelUnit": "ppb",
+          "accuracyPercent": 103.91,
+          "dispersionPercent": 2.52,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        }
+      ]
+    },
+    {
+      "symbol": "Li",
+      "name": "Lithium",
+      "method": "ICP-MS",
+      "family": "icp",
+      "levels": [
+        {
+          "levelValue": 16.66,
+          "levelUnit": "ppb",
+          "accuracyPercent": 102.76,
+          "dispersionPercent": 3.49,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 83.3,
+          "levelUnit": "ppb",
+          "accuracyPercent": 103.07,
+          "dispersionPercent": 2.33,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 166.6,
+          "levelUnit": "ppb",
+          "accuracyPercent": 102.51,
+          "dispersionPercent": 2.11,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        }
+      ]
+    },
+    {
+      "symbol": "Mg",
+      "name": "Magnesium",
+      "method": "Cation IC",
+      "family": "ion-chromatography",
+      "levels": [
+        {
+          "levelValue": 1000,
+          "levelUnit": "ppm",
+          "accuracyPercent": 100.08,
+          "dispersionPercent": 0.37,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 1250,
+          "levelUnit": "ppm",
+          "accuracyPercent": 99.52,
+          "dispersionPercent": 0.67,
+          "measurements": 23,
+          "timeSpan": "on 23 consecutive days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 1600,
+          "levelUnit": "ppm",
+          "accuracyPercent": 100.29,
+          "dispersionPercent": 0.33,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        }
+      ]
+    },
+    {
+      "symbol": "Mn",
+      "name": "Manganese",
+      "method": "ICP-MS",
+      "family": "icp",
+      "levels": [
+        {
+          "levelValue": 1,
+          "levelUnit": "ppb",
+          "accuracyPercent": 93.71,
+          "dispersionPercent": 6.43,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 5,
+          "levelUnit": "ppb",
+          "accuracyPercent": 93.05,
+          "dispersionPercent": 4.35,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 10,
+          "levelUnit": "ppb",
+          "accuracyPercent": 94.65,
+          "dispersionPercent": 3.37,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 2.47,
+          "levelUnit": "ppb",
+          "accuracyPercent": 90.57,
+          "dispersionPercent": 2.92,
+          "measurements": 18,
+          "timeSpan": "on 18 consecutive days, CRM data",
+          "materialType": "certified reference material"
+        }
+      ]
+    },
+    {
+      "symbol": "Mo",
+      "name": "Molybdenum",
+      "method": "ICP-MS",
+      "family": "icp",
+      "levels": [
+        {
+          "levelValue": 5,
+          "levelUnit": "ppb",
+          "accuracyPercent": 101.24,
+          "dispersionPercent": 4.94,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 25,
+          "levelUnit": "ppb",
+          "accuracyPercent": 102.21,
+          "dispersionPercent": 1.92,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 50,
+          "levelUnit": "ppb",
+          "accuracyPercent": 102.65,
+          "dispersionPercent": 2.1,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 12,
+          "levelUnit": "ppb",
+          "accuracyPercent": 109.85,
+          "dispersionPercent": 4.16,
+          "measurements": 18,
+          "timeSpan": "on 18 consecutive days, CRM data",
+          "materialType": "certified reference material"
+        }
+      ]
+    },
+    {
+      "symbol": "Na",
+      "name": "Sodium",
+      "method": "Cation IC",
+      "family": "ion-chromatography",
+      "levels": [
+        {
+          "levelValue": 10000,
+          "levelUnit": "ppm",
+          "accuracyPercent": 100.4,
+          "dispersionPercent": 0.94,
+          "measurements": 23,
+          "timeSpan": "on 23 consecutive days",
+          "materialType": "control sample"
+        }
+      ]
+    },
+    {
+      "symbol": "Nd",
+      "name": "Neodymium",
+      "method": "ICP-MS",
+      "family": "icp",
+      "levels": [
+        {
+          "levelValue": 1,
+          "levelUnit": "ppb",
+          "accuracyPercent": 102.56,
+          "dispersionPercent": 8.49,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 5,
+          "levelUnit": "ppb",
+          "accuracyPercent": 100.43,
+          "dispersionPercent": 4.45,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 10,
+          "levelUnit": "ppb",
+          "accuracyPercent": 101.21,
+          "dispersionPercent": 5.57,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        }
+      ]
+    },
+    {
+      "symbol": "Ni",
+      "name": "Nickel",
+      "method": "ICP-MS",
+      "family": "icp",
+      "levels": [
+        {
+          "levelValue": 1,
+          "levelUnit": "ppb",
+          "accuracyPercent": 101.7,
+          "dispersionPercent": 3.32,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 5,
+          "levelUnit": "ppb",
+          "accuracyPercent": 95.7,
+          "dispersionPercent": 2.26,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 10,
+          "levelUnit": "ppb",
+          "accuracyPercent": 95.05,
+          "dispersionPercent": 1.85,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 1.04,
+          "levelUnit": "ppb",
+          "accuracyPercent": 105.36,
+          "dispersionPercent": 6.02,
+          "measurements": 18,
+          "timeSpan": "on 18 consecutive days, CRM data",
+          "materialType": "certified reference material"
+        }
+      ]
+    },
+    {
+      "symbol": "NO2",
+      "name": "Nitrite",
+      "method": "Anion-Chromatography",
+      "family": "ion-chromatography",
+      "levels": [
+        {
+          "levelValue": 0.5,
+          "levelUnit": "ppm",
+          "accuracyPercent": 83.68,
+          "dispersionPercent": 9.06,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 5,
+          "levelUnit": "ppm",
+          "accuracyPercent": 96.51,
+          "dispersionPercent": 2.27,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        }
+      ]
+    },
+    {
+      "symbol": "NO3",
+      "name": "Nitrate",
+      "method": "Anion-Chromatography",
+      "family": "ion-chromatography",
+      "levels": [
+        {
+          "levelValue": 10,
+          "levelUnit": "ppm",
+          "accuracyPercent": 101.64,
+          "dispersionPercent": 1.24,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 100,
+          "levelUnit": "ppm",
+          "accuracyPercent": 101.3,
+          "dispersionPercent": 0.43,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        }
+      ]
+    },
+    {
+      "symbol": "Pb",
+      "name": "Lead",
+      "method": "ICP-MS",
+      "family": "icp",
+      "levels": [
+        {
+          "levelValue": 1,
+          "levelUnit": "ppb",
+          "accuracyPercent": 90.92,
+          "dispersionPercent": 1.71,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 5,
+          "levelUnit": "ppb",
+          "accuracyPercent": 89.86,
+          "dispersionPercent": 1.56,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 10,
+          "levelUnit": "ppb",
+          "accuracyPercent": 89.74,
+          "dispersionPercent": 1.13,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 0.098,
+          "levelUnit": "ppb",
+          "accuracyPercent": 115.02,
+          "dispersionPercent": 15.86,
+          "measurements": 18,
+          "timeSpan": "on 18 consecutive days, CRM data",
+          "materialType": "certified reference material"
+        }
+      ]
+    },
+    {
+      "symbol": "PO4",
+      "name": "Phosphate",
+      "method": "UV/VIS-Photometry",
+      "family": "colorimetric-or-other",
+      "levels": [
+        {
+          "levelValue": 0.05,
+          "levelUnit": "ppm",
+          "accuracyPercent": 96.59,
+          "dispersionPercent": 10.11,
+          "measurements": 6,
+          "timeSpan": "split over 2 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 0.25,
+          "levelUnit": "ppm",
+          "accuracyPercent": 93.02,
+          "dispersionPercent": 3.25,
+          "measurements": 6,
+          "timeSpan": "split over 2 days",
+          "materialType": "control sample"
+        }
+      ]
+    },
+    {
+      "symbol": "Rb",
+      "name": "Rubidium",
+      "method": "ICP-MS",
+      "family": "icp",
+      "levels": [
+        {
+          "levelValue": 16.66,
+          "levelUnit": "ppb",
+          "accuracyPercent": 102.93,
+          "dispersionPercent": 2.68,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 83.3,
+          "levelUnit": "ppb",
+          "accuracyPercent": 99.66,
+          "dispersionPercent": 2.34,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 166.6,
+          "levelUnit": "ppb",
+          "accuracyPercent": 102.2,
+          "dispersionPercent": 1.22,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        }
+      ]
+    },
+    {
+      "symbol": "Ru",
+      "name": "Ruthenium",
+      "method": "ICP-MS",
+      "family": "icp",
+      "levels": [
+        {
+          "levelValue": 1,
+          "levelUnit": "ppb",
+          "accuracyPercent": 96.84,
+          "dispersionPercent": 4.99,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 5,
+          "levelUnit": "ppb",
+          "accuracyPercent": 96.02,
+          "dispersionPercent": 1.88,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 10,
+          "levelUnit": "ppb",
+          "accuracyPercent": 97.56,
+          "dispersionPercent": 2.27,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        }
+      ]
+    },
+    {
+      "symbol": "S",
+      "name": "Sulfate",
+      "method": "Anion IC",
+      "family": "ion-chromatography",
+      "levels": [
+        {
+          "levelValue": 2000,
+          "levelUnit": "ppm",
+          "accuracyPercent": 103.06,
+          "dispersionPercent": 0.36,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 2500,
+          "levelUnit": "ppm",
+          "accuracyPercent": 102.99,
+          "dispersionPercent": 0.31,
+          "measurements": 23,
+          "timeSpan": "on 23 consecutive days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 3000,
+          "levelUnit": "ppm",
+          "accuracyPercent": 103.2,
+          "dispersionPercent": 0.3,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        }
+      ]
+    },
+    {
+      "symbol": "Sb",
+      "name": "Antimony",
+      "method": "ICP-MS",
+      "family": "icp",
+      "levels": [
+        {
+          "levelValue": 1,
+          "levelUnit": "ppb",
+          "accuracyPercent": 93.6,
+          "dispersionPercent": 7.31,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 5,
+          "levelUnit": "ppb",
+          "accuracyPercent": 99.39,
+          "dispersionPercent": 4.39,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 10,
+          "levelUnit": "ppb",
+          "accuracyPercent": 99.51,
+          "dispersionPercent": 1.42,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        }
+      ]
+    },
+    {
+      "symbol": "Se",
+      "name": "Selenium",
+      "method": "ICP-MS",
+      "family": "icp",
+      "levels": [
+        {
+          "levelValue": 1,
+          "levelUnit": "ppb",
+          "accuracyPercent": 101.66,
+          "dispersionPercent": 3.36,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 5,
+          "levelUnit": "ppb",
+          "accuracyPercent": 101.98,
+          "dispersionPercent": 2.03,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 10,
+          "levelUnit": "ppb",
+          "accuracyPercent": 102.5,
+          "dispersionPercent": 1.84,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        }
+      ]
+    },
+    {
+      "symbol": "Si",
+      "name": "Silicon",
+      "method": "ICP-MS",
+      "family": "icp",
+      "levels": [
+        {
+          "levelValue": 100,
+          "levelUnit": "ppb",
+          "accuracyPercent": 103.58,
+          "dispersionPercent": 2.26,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 1000,
+          "levelUnit": "ppb",
+          "accuracyPercent": 98.52,
+          "dispersionPercent": 0.99,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        }
+      ]
+    },
+    {
+      "symbol": "Sn",
+      "name": "Tin",
+      "method": "ICP-MS",
+      "family": "icp",
+      "levels": [
+        {
+          "levelValue": 1,
+          "levelUnit": "ppb",
+          "accuracyPercent": 99.02,
+          "dispersionPercent": 6.73,
+          "measurements": 6,
+          "timeSpan": "split over 2 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 5,
+          "levelUnit": "ppb",
+          "accuracyPercent": 101.31,
+          "dispersionPercent": 2.7,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 10,
+          "levelUnit": "ppb",
+          "accuracyPercent": 99.38,
+          "dispersionPercent": 3.09,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        }
+      ]
+    },
+    {
+      "symbol": "Sr",
+      "name": "Strontium",
+      "method": "ICP-MS",
+      "family": "icp",
+      "levels": [
+        {
+          "levelValue": 1,
+          "levelUnit": "ppm",
+          "accuracyPercent": 96.25,
+          "dispersionPercent": 1.39,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 10,
+          "levelUnit": "ppm",
+          "accuracyPercent": 103.28,
+          "dispersionPercent": 1.56,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        }
+      ]
+    },
+    {
+      "symbol": "Te",
+      "name": "Tellurium",
+      "method": "ICP-MS",
+      "family": "icp",
+      "levels": [
+        {
+          "levelValue": 1,
+          "levelUnit": "ppb",
+          "accuracyPercent": 90.18,
+          "dispersionPercent": 22.46,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 5,
+          "levelUnit": "ppb",
+          "accuracyPercent": 93.29,
+          "dispersionPercent": 19.37,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 10,
+          "levelUnit": "ppb",
+          "accuracyPercent": 93.42,
+          "dispersionPercent": 8.06,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        }
+      ]
+    },
+    {
+      "symbol": "Th",
+      "name": "Thorium",
+      "method": "ICP-MS",
+      "family": "icp",
+      "levels": [
+        {
+          "levelValue": 0.33,
+          "levelUnit": "ppb",
+          "accuracyPercent": 80.91,
+          "dispersionPercent": 7.85,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 1.67,
+          "levelUnit": "ppb",
+          "accuracyPercent": 91.4,
+          "dispersionPercent": 2.61,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 3.34,
+          "levelUnit": "ppb",
+          "accuracyPercent": 92.18,
+          "dispersionPercent": 2.6,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        }
+      ]
+    },
+    {
+      "symbol": "Ti",
+      "name": "Titanium",
+      "method": "ICP-MS",
+      "family": "icp",
+      "levels": [
+        {
+          "levelValue": 1,
+          "levelUnit": "ppb",
+          "accuracyPercent": 98.15,
+          "dispersionPercent": 26.67,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 5,
+          "levelUnit": "ppb",
+          "accuracyPercent": 99.5,
+          "dispersionPercent": 16.7,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 10,
+          "levelUnit": "ppb",
+          "accuracyPercent": 101.81,
+          "dispersionPercent": 9.71,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        }
+      ]
+    },
+    {
+      "symbol": "Tl",
+      "name": "Thallium",
+      "method": "ICP-MS",
+      "family": "icp",
+      "levels": [
+        {
+          "levelValue": 1,
+          "levelUnit": "ppb",
+          "accuracyPercent": 89.5,
+          "dispersionPercent": 3.83,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 5,
+          "levelUnit": "ppb",
+          "accuracyPercent": 88.17,
+          "dispersionPercent": 1.91,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 10,
+          "levelUnit": "ppb",
+          "accuracyPercent": 89.15,
+          "dispersionPercent": 1.47,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        }
+      ]
+    },
+    {
+      "symbol": "U",
+      "name": "Uranium",
+      "method": "ICP-MS",
+      "family": "icp",
+      "levels": [
+        {
+          "levelValue": 0.33,
+          "levelUnit": "ppb",
+          "accuracyPercent": 95.18,
+          "dispersionPercent": 8.39,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 1.67,
+          "levelUnit": "ppb",
+          "accuracyPercent": 90.25,
+          "dispersionPercent": 2.46,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 3.34,
+          "levelUnit": "ppb",
+          "accuracyPercent": 91.03,
+          "dispersionPercent": 1.5,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        }
+      ]
+    },
+    {
+      "symbol": "V",
+      "name": "Vanadium",
+      "method": "ICP-MS",
+      "family": "icp",
+      "levels": [
+        {
+          "levelValue": 1,
+          "levelUnit": "ppb",
+          "accuracyPercent": 109.99,
+          "dispersionPercent": 5.16,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 5,
+          "levelUnit": "ppb",
+          "accuracyPercent": 101.78,
+          "dispersionPercent": 2.19,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 10,
+          "levelUnit": "ppb",
+          "accuracyPercent": 100.14,
+          "dispersionPercent": 1.24,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        }
+      ]
+    },
+    {
+      "symbol": "W",
+      "name": "Tungsten",
+      "method": "ICP-MS",
+      "family": "icp",
+      "levels": [
+        {
+          "levelValue": 1,
+          "levelUnit": "ppb",
+          "accuracyPercent": 102.22,
+          "dispersionPercent": 9.9,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 5,
+          "levelUnit": "ppb",
+          "accuracyPercent": 94.3,
+          "dispersionPercent": 4.28,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 10,
+          "levelUnit": "ppb",
+          "accuracyPercent": 93.85,
+          "dispersionPercent": 1.02,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        }
+      ]
+    },
+    {
+      "symbol": "Zn",
+      "name": "Zinc",
+      "method": "ICP-MS",
+      "family": "icp",
+      "levels": [
+        {
+          "levelValue": 5,
+          "levelUnit": "ppb",
+          "accuracyPercent": 94.56,
+          "dispersionPercent": 3.9,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 25,
+          "levelUnit": "ppb",
+          "accuracyPercent": 95.21,
+          "dispersionPercent": 3.05,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        },
+        {
+          "levelValue": 50,
+          "levelUnit": "ppb",
+          "accuracyPercent": 94.82,
+          "dispersionPercent": 2.39,
+          "measurements": 9,
+          "timeSpan": "split over 3 days",
+          "materialType": "control sample"
+        }
+      ]
+    }
+  ]
+}

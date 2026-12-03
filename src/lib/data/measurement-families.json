@@ -1,0 +1,471 @@
+{
+  "_generated": "scripts/build-reference-data.mjs — do not edit by hand",
+  "_default": "unknown. A parameter absent from `bySymbol` has no documented method.",
+  "_whyMostlyUnknown": "Only one of the six laboratories examined publishes a per-parameter method breakdown. ATI, Triton, Fauna Marin and Reef Labs advertise \"ICP\" as a product name and do not say what actually measured each line.",
+  "_perLabCaveat": "A family here reflects the evidence available, not a law of the parameter. Oceamo runs Cl, Br, F and sulphate on an ion chromatograph; a laboratory with only an ICP-OES would have to get them off the plasma. Where the evidence is single-lab, treat it as such.",
+  "bySymbol": {
+    "B": {
+      "family": "icp",
+      "lab": "oceamo",
+      "url": "https://www.reef2reef.com/threads/what-three-icp-labs-publish-as-reference-ranges-and-what-none-of-them-publish.1166330/post-14471509",
+      "retrieved": "2026-08-05",
+      "readDirectly": true,
+      "quote": "Method: ICP-MS",
+      "obtainedVia": "PDF supplied by the user. reef2reef.com returns HTTP 403 to script clients, so the file could not be fetched here; it was parsed locally once and is NOT committed to this repository."
+    },
+    "Sr": {
+      "family": "icp",
+      "lab": "oceamo",
+      "url": "https://www.reef2reef.com/threads/what-three-icp-labs-publish-as-reference-ranges-and-what-none-of-them-publish.1166330/post-14471509",
+      "retrieved": "2026-08-05",
+      "readDirectly": true,
+      "quote": "Method: ICP-MS",
+      "obtainedVia": "PDF supplied by the user. reef2reef.com returns HTTP 403 to script clients, so the file could not be fetched here; it was parsed locally once and is NOT committed to this repository."
+    },
+    "Li": {
+      "family": "icp",
+      "lab": "oceamo",
+      "url": "https://www.reef2reef.com/threads/what-three-icp-labs-publish-as-reference-ranges-and-what-none-of-them-publish.1166330/post-14471509",
+      "retrieved": "2026-08-05",
+      "readDirectly": true,
+      "quote": "Method: ICP-MS",
+      "obtainedVia": "PDF supplied by the user. reef2reef.com returns HTTP 403 to script clients, so the file could not be fetched here; it was parsed locally once and is NOT committed to this repository."
+    },
+    "Si": {
+      "family": "icp",
+      "lab": "oceamo",
+      "url": "https://www.reef2reef.com/threads/what-three-icp-labs-publish-as-reference-ranges-and-what-none-of-them-publish.1166330/post-14471509",
+      "retrieved": "2026-08-05",
+      "readDirectly": true,
+      "quote": "Method: ICP-MS",
+      "obtainedVia": "PDF supplied by the user. reef2reef.com returns HTTP 403 to script clients, so the file could not be fetched here; it was parsed locally once and is NOT committed to this repository."
+    },
+    "I": {
+      "family": "icp",
+      "lab": "oceamo",
+      "url": "https://www.reef2reef.com/threads/what-three-icp-labs-publish-as-reference-ranges-and-what-none-of-them-publish.1166330/post-14471509",
+      "retrieved": "2026-08-05",
+      "readDirectly": true,
+      "quote": "Method: ICP-MS",
+      "obtainedVia": "PDF supplied by the user. reef2reef.com returns HTTP 403 to script clients, so the file could not be fetched here; it was parsed locally once and is NOT committed to this repository."
+    },
+    "Ba": {
+      "family": "icp",
+      "lab": "oceamo",
+      "url": "https://www.reef2reef.com/threads/what-three-icp-labs-publish-as-reference-ranges-and-what-none-of-them-publish.1166330/post-14471509",
+      "retrieved": "2026-08-05",
+      "readDirectly": true,
+      "quote": "Method: ICP-MS",
+      "obtainedVia": "PDF supplied by the user. reef2reef.com returns HTTP 403 to script clients, so the file could not be fetched here; it was parsed locally once and is NOT committed to this repository."
+    },
+    "Mo": {
+      "family": "icp",
+      "lab": "oceamo",
+      "url": "https://www.reef2reef.com/threads/what-three-icp-labs-publish-as-reference-ranges-and-what-none-of-them-publish.1166330/post-14471509",
+      "retrieved": "2026-08-05",
+      "readDirectly": true,
+      "quote": "Method: ICP-MS",
+      "obtainedVia": "PDF supplied by the user. reef2reef.com returns HTTP 403 to script clients, so the file could not be fetched here; it was parsed locally once and is NOT committed to this repository."
+    },
+    "Ni": {
+      "family": "icp",
+      "lab": "oceamo",
+      "url": "https://www.reef2reef.com/threads/what-three-icp-labs-publish-as-reference-ranges-and-what-none-of-them-publish.1166330/post-14471509",
+      "retrieved": "2026-08-05",
+      "readDirectly": true,
+      "quote": "Method: ICP-MS",
+      "obtainedVia": "PDF supplied by the user. reef2reef.com returns HTTP 403 to script clients, so the file could not be fetched here; it was parsed locally once and is NOT committed to this repository."
+    },
+    "Mn": {
+      "family": "icp",
+      "lab": "oceamo",
+      "url": "https://www.reef2reef.com/threads/what-three-icp-labs-publish-as-reference-ranges-and-what-none-of-them-publish.1166330/post-14471509",
+      "retrieved": "2026-08-05",
+      "readDirectly": true,
+      "quote": "Method: ICP-MS",
+      "obtainedVia": "PDF supplied by the user. reef2reef.com returns HTTP 403 to script clients, so the file could not be fetched here; it was parsed locally once and is NOT committed to this repository."
+    },
+    "Cr": {
+      "family": "icp",
+      "lab": "oceamo",
+      "url": "https://www.reef2reef.com/threads/what-three-icp-labs-publish-as-reference-ranges-and-what-none-of-them-publish.1166330/post-14471509",
+      "retrieved": "2026-08-05",
+      "readDirectly": true,
+      "quote": "Method: ICP-MS",
+      "obtainedVia": "PDF supplied by the user. reef2reef.com returns HTTP 403 to script clients, so the file could not be fetched here; it was parsed locally once and is NOT committed to this repository."
+    },
+    "Co": {
+      "family": "icp",
+      "lab": "oceamo",
+      "url": "https://www.reef2reef.com/threads/what-three-icp-labs-publish-as-reference-ranges-and-what-none-of-them-publish.1166330/post-14471509",
+      "retrieved": "2026-08-05",
+      "readDirectly": true,
+      "quote": "Method: ICP-MS",
+      "obtainedVia": "PDF supplied by the user. reef2reef.com returns HTTP 403 to script clients, so the file could not be fetched here; it was parsed locally once and is NOT committed to this repository."
+    },
+    "Fe": {
+      "family": "icp",
+      "lab": "oceamo",
+      "url": "https://www.reef2reef.com/threads/what-three-icp-labs-publish-as-reference-ranges-and-what-none-of-them-publish.1166330/post-14471509",
+      "retrieved": "2026-08-05",
+      "readDirectly": true,
+      "quote": "Method: ICP-MS",
+      "obtainedVia": "PDF supplied by the user. reef2reef.com returns HTTP 403 to script clients, so the file could not be fetched here; it was parsed locally once and is NOT committed to this repository."
+    },
+    "Cu": {
+      "family": "icp",
+      "lab": "oceamo",
+      "url": "https://www.reef2reef.com/threads/what-three-icp-labs-publish-as-reference-ranges-and-what-none-of-them-publish.1166330/post-14471509",
+      "retrieved": "2026-08-05",
+      "readDirectly": true,
+      "quote": "Method: ICP-MS",
+      "obtainedVia": "PDF supplied by the user. reef2reef.com returns HTTP 403 to script clients, so the file could not be fetched here; it was parsed locally once and is NOT committed to this repository."
+    },
+    "V": {
+      "family": "icp",
+      "lab": "oceamo",
+      "url": "https://www.reef2reef.com/threads/what-three-icp-labs-publish-as-reference-ranges-and-what-none-of-them-publish.1166330/post-14471509",
+      "retrieved": "2026-08-05",
+      "readDirectly": true,
+      "quote": "Method: ICP-MS",
+      "obtainedVia": "PDF supplied by the user. reef2reef.com returns HTTP 403 to script clients, so the file could not be fetched here; it was parsed locally once and is NOT committed to this repository."
+    },
+    "Zn": {
+      "family": "icp",
+      "lab": "oceamo",
+      "url": "https://www.reef2reef.com/threads/what-three-icp-labs-publish-as-reference-ranges-and-what-none-of-them-publish.1166330/post-14471509",
+      "retrieved": "2026-08-05",
+      "readDirectly": true,
+      "quote": "Method: ICP-MS",
+      "obtainedVia": "PDF supplied by the user. reef2reef.com returns HTTP 403 to script clients, so the file could not be fetched here; it was parsed locally once and is NOT committed to this repository."
+    },
+    "Sn": {
+      "family": "icp",
+      "lab": "oceamo",
+      "url": "https://www.reef2reef.com/threads/what-three-icp-labs-publish-as-reference-ranges-and-what-none-of-them-publish.1166330/post-14471509",
+      "retrieved": "2026-08-05",
+      "readDirectly": true,
+      "quote": "Method: ICP-MS",
+      "obtainedVia": "PDF supplied by the user. reef2reef.com returns HTTP 403 to script clients, so the file could not be fetched here; it was parsed locally once and is NOT committed to this repository."
+    },
+    "P": {
+      "family": "icp",
+      "lab": "oceamo",
+      "url": "https://en.oceamo.com/product-page/oceamo-icp-ms-meerwasseranalyse/",
+      "retrieved": "2026-08-05",
+      "quote": "listed under \"ICP-MS:\" in Oceamo's method breakdown"
+    },
+    "Al": {
+      "family": "icp",
+      "lab": "oceamo",
+      "url": "https://www.reef2reef.com/threads/what-three-icp-labs-publish-as-reference-ranges-and-what-none-of-them-publish.1166330/post-14471509",
+      "retrieved": "2026-08-05",
+      "readDirectly": true,
+      "quote": "Method: ICP-MS",
+      "obtainedVia": "PDF supplied by the user. reef2reef.com returns HTTP 403 to script clients, so the file could not be fetched here; it was parsed locally once and is NOT committed to this repository."
+    },
+    "Sb": {
+      "family": "icp",
+      "lab": "oceamo",
+      "url": "https://www.reef2reef.com/threads/what-three-icp-labs-publish-as-reference-ranges-and-what-none-of-them-publish.1166330/post-14471509",
+      "retrieved": "2026-08-05",
+      "readDirectly": true,
+      "quote": "Method: ICP-MS",
+      "obtainedVia": "PDF supplied by the user. reef2reef.com returns HTTP 403 to script clients, so the file could not be fetched here; it was parsed locally once and is NOT committed to this repository."
+    },
+    "Pb": {
+      "family": "icp",
+      "lab": "oceamo",
+      "url": "https://www.reef2reef.com/threads/what-three-icp-labs-publish-as-reference-ranges-and-what-none-of-them-publish.1166330/post-14471509",
+      "retrieved": "2026-08-05",
+      "readDirectly": true,
+      "quote": "Method: ICP-MS",
+      "obtainedVia": "PDF supplied by the user. reef2reef.com returns HTTP 403 to script clients, so the file could not be fetched here; it was parsed locally once and is NOT committed to this repository."
+    },
+    "Cd": {
+      "family": "icp",
+      "lab": "oceamo",
+      "url": "https://www.reef2reef.com/threads/what-three-icp-labs-publish-as-reference-ranges-and-what-none-of-them-publish.1166330/post-14471509",
+      "retrieved": "2026-08-05",
+      "readDirectly": true,
+      "quote": "Method: ICP-MS",
+      "obtainedVia": "PDF supplied by the user. reef2reef.com returns HTTP 403 to script clients, so the file could not be fetched here; it was parsed locally once and is NOT committed to this repository."
+    },
+    "Ti": {
+      "family": "icp",
+      "lab": "oceamo",
+      "url": "https://www.reef2reef.com/threads/what-three-icp-labs-publish-as-reference-ranges-and-what-none-of-them-publish.1166330/post-14471509",
+      "retrieved": "2026-08-05",
+      "readDirectly": true,
+      "quote": "Method: ICP-MS",
+      "obtainedVia": "PDF supplied by the user. reef2reef.com returns HTTP 403 to script clients, so the file could not be fetched here; it was parsed locally once and is NOT committed to this repository."
+    },
+    "Hg": {
+      "family": "icp",
+      "lab": "oceamo",
+      "url": "https://www.reef2reef.com/threads/what-three-icp-labs-publish-as-reference-ranges-and-what-none-of-them-publish.1166330/post-14471509",
+      "retrieved": "2026-08-05",
+      "readDirectly": true,
+      "quote": "Method: ICP-MS",
+      "obtainedVia": "PDF supplied by the user. reef2reef.com returns HTTP 403 to script clients, so the file could not be fetched here; it was parsed locally once and is NOT committed to this repository."
+    },
+    "As": {
+      "family": "icp",
+      "lab": "oceamo",
+      "url": "https://www.reef2reef.com/threads/what-three-icp-labs-publish-as-reference-ranges-and-what-none-of-them-publish.1166330/post-14471509",
+      "retrieved": "2026-08-05",
+      "readDirectly": true,
+      "quote": "Method: ICP-MS",
+      "obtainedVia": "PDF supplied by the user. reef2reef.com returns HTTP 403 to script clients, so the file could not be fetched here; it was parsed locally once and is NOT committed to this repository."
+    },
+    "Rb": {
+      "family": "icp",
+      "lab": "oceamo",
+      "url": "https://www.reef2reef.com/threads/what-three-icp-labs-publish-as-reference-ranges-and-what-none-of-them-publish.1166330/post-14471509",
+      "retrieved": "2026-08-05",
+      "readDirectly": true,
+      "quote": "Method: ICP-MS",
+      "obtainedVia": "PDF supplied by the user. reef2reef.com returns HTTP 403 to script clients, so the file could not be fetched here; it was parsed locally once and is NOT committed to this repository."
+    },
+    "La": {
+      "family": "icp",
+      "lab": "oceamo",
+      "url": "https://www.reef2reef.com/threads/what-three-icp-labs-publish-as-reference-ranges-and-what-none-of-them-publish.1166330/post-14471509",
+      "retrieved": "2026-08-05",
+      "readDirectly": true,
+      "quote": "Method: ICP-MS",
+      "obtainedVia": "PDF supplied by the user. reef2reef.com returns HTTP 403 to script clients, so the file could not be fetched here; it was parsed locally once and is NOT committed to this repository."
+    },
+    "W": {
+      "family": "icp",
+      "lab": "oceamo",
+      "url": "https://www.reef2reef.com/threads/what-three-icp-labs-publish-as-reference-ranges-and-what-none-of-them-publish.1166330/post-14471509",
+      "retrieved": "2026-08-05",
+      "readDirectly": true,
+      "quote": "Method: ICP-MS",
+      "obtainedVia": "PDF supplied by the user. reef2reef.com returns HTTP 403 to script clients, so the file could not be fetched here; it was parsed locally once and is NOT committed to this repository."
+    },
+    "Nd": {
+      "family": "icp",
+      "lab": "oceamo",
+      "url": "https://www.reef2reef.com/threads/what-three-icp-labs-publish-as-reference-ranges-and-what-none-of-them-publish.1166330/post-14471509",
+      "retrieved": "2026-08-05",
+      "readDirectly": true,
+      "quote": "Method: ICP-MS",
+      "obtainedVia": "PDF supplied by the user. reef2reef.com returns HTTP 403 to script clients, so the file could not be fetched here; it was parsed locally once and is NOT committed to this repository."
+    },
+    "Te": {
+      "family": "icp",
+      "lab": "oceamo",
+      "url": "https://www.reef2reef.com/threads/what-three-icp-labs-publish-as-reference-ranges-and-what-none-of-them-publish.1166330/post-14471509",
+      "retrieved": "2026-08-05",
+      "readDirectly": true,
+      "quote": "Method: ICP-MS",
+      "obtainedVia": "PDF supplied by the user. reef2reef.com returns HTTP 403 to script clients, so the file could not be fetched here; it was parsed locally once and is NOT committed to this repository."
+    },
+    "Ga": {
+      "family": "icp",
+      "lab": "oceamo",
+      "url": "https://www.reef2reef.com/threads/what-three-icp-labs-publish-as-reference-ranges-and-what-none-of-them-publish.1166330/post-14471509",
+      "retrieved": "2026-08-05",
+      "readDirectly": true,
+      "quote": "Method: ICP-MS",
+      "obtainedVia": "PDF supplied by the user. reef2reef.com returns HTTP 403 to script clients, so the file could not be fetched here; it was parsed locally once and is NOT committed to this repository."
+    },
+    "Na": {
+      "family": "ion-chromatography",
+      "lab": "oceamo",
+      "url": "https://www.reef2reef.com/threads/what-three-icp-labs-publish-as-reference-ranges-and-what-none-of-them-publish.1166330/post-14471509",
+      "retrieved": "2026-08-05",
+      "readDirectly": true,
+      "quote": "Method: Cation IC",
+      "obtainedVia": "PDF supplied by the user. reef2reef.com returns HTTP 403 to script clients, so the file could not be fetched here; it was parsed locally once and is NOT committed to this repository."
+    },
+    "NO3": {
+      "family": "ion-chromatography",
+      "lab": "oceamo",
+      "url": "https://www.reef2reef.com/threads/what-three-icp-labs-publish-as-reference-ranges-and-what-none-of-them-publish.1166330/post-14471509",
+      "retrieved": "2026-08-05",
+      "readDirectly": true,
+      "quote": "Method: Anion-Chromatography",
+      "obtainedVia": "PDF supplied by the user. reef2reef.com returns HTTP 403 to script clients, so the file could not be fetched here; it was parsed locally once and is NOT committed to this repository."
+    },
+    "F": {
+      "family": "ion-chromatography",
+      "lab": "oceamo",
+      "url": "https://www.reef2reef.com/threads/what-three-icp-labs-publish-as-reference-ranges-and-what-none-of-them-publish.1166330/post-14471509",
+      "retrieved": "2026-08-05",
+      "readDirectly": true,
+      "quote": "Method: Anion IC",
+      "obtainedVia": "PDF supplied by the user. reef2reef.com returns HTTP 403 to script clients, so the file could not be fetched here; it was parsed locally once and is NOT committed to this repository."
+    },
+    "S": {
+      "family": "ion-chromatography",
+      "lab": "oceamo",
+      "url": "https://www.reef2reef.com/threads/what-three-icp-labs-publish-as-reference-ranges-and-what-none-of-them-publish.1166330/post-14471509",
+      "retrieved": "2026-08-05",
+      "readDirectly": true,
+      "quote": "Method: Anion IC",
+      "obtainedVia": "PDF supplied by the user. reef2reef.com returns HTTP 403 to script clients, so the file could not be fetched here; it was parsed locally once and is NOT committed to this repository."
+    },
+    "NO2": {
+      "family": "ion-chromatography",
+      "lab": "oceamo",
+      "url": "https://www.reef2reef.com/threads/what-three-icp-labs-publish-as-reference-ranges-and-what-none-of-them-publish.1166330/post-14471509",
+      "retrieved": "2026-08-05",
+      "readDirectly": true,
+      "quote": "Method: Anion-Chromatography",
+      "obtainedVia": "PDF supplied by the user. reef2reef.com returns HTTP 403 to script clients, so the file could not be fetched here; it was parsed locally once and is NOT committed to this repository."
+    },
+    "Br": {
+      "family": "ion-chromatography",
+      "lab": "oceamo",
+      "url": "https://www.reef2reef.com/threads/what-three-icp-labs-publish-as-reference-ranges-and-what-none-of-them-publish.1166330/post-14471509",
+      "retrieved": "2026-08-05",
+      "readDirectly": true,
+      "quote": "Method: Anion IC",
+      "obtainedVia": "PDF supplied by the user. reef2reef.com returns HTTP 403 to script clients, so the file could not be fetched here; it was parsed locally once and is NOT committed to this repository."
+    },
+    "Cl": {
+      "family": "ion-chromatography",
+      "lab": "oceamo",
+      "url": "https://en.oceamo.com/product-page/oceamo-icp-ms-meerwasseranalyse/",
+      "retrieved": "2026-08-05",
+      "quote": "listed under \"IC:\" in Oceamo's method breakdown"
+    },
+    "Mg": {
+      "family": "ion-chromatography",
+      "lab": "oceamo",
+      "url": "https://www.reef2reef.com/threads/what-three-icp-labs-publish-as-reference-ranges-and-what-none-of-them-publish.1166330/post-14471509",
+      "retrieved": "2026-08-05",
+      "readDirectly": true,
+      "quote": "Method: Cation IC",
+      "obtainedVia": "PDF supplied by the user. reef2reef.com returns HTTP 403 to script clients, so the file could not be fetched here; it was parsed locally once and is NOT committed to this repository.",
+      "supersedes": "The product page listed this parameter under both ICP-MS and IC. The 2023 dataset states one method on the parameter's own page, so the conflict is resolved rather than carried."
+    },
+    "Ca": {
+      "family": "ion-chromatography",
+      "lab": "oceamo",
+      "url": "https://www.reef2reef.com/threads/what-three-icp-labs-publish-as-reference-ranges-and-what-none-of-them-publish.1166330/post-14471509",
+      "retrieved": "2026-08-05",
+      "readDirectly": true,
+      "quote": "Method: Cation IC",
+      "obtainedVia": "PDF supplied by the user. reef2reef.com returns HTTP 403 to script clients, so the file could not be fetched here; it was parsed locally once and is NOT committed to this repository.",
+      "supersedes": "The product page listed this parameter under both ICP-MS and IC. The 2023 dataset states one method on the parameter's own page, so the conflict is resolved rather than carried."
+    },
+    "K": {
+      "family": "ion-chromatography",
+      "lab": "oceamo",
+      "url": "https://www.reef2reef.com/threads/what-three-icp-labs-publish-as-reference-ranges-and-what-none-of-them-publish.1166330/post-14471509",
+      "retrieved": "2026-08-05",
+      "readDirectly": true,
+      "quote": "Method: Cation IC",
+      "obtainedVia": "PDF supplied by the user. reef2reef.com returns HTTP 403 to script clients, so the file could not be fetched here; it was parsed locally once and is NOT committed to this repository.",
+      "supersedes": "The product page listed this parameter under both ICP-MS and IC. The 2023 dataset states one method on the parameter's own page, so the conflict is resolved rather than carried."
+    },
+    "KH": {
+      "family": "titration",
+      "lab": "oceamo",
+      "url": "https://www.reef2reef.com/threads/what-three-icp-labs-publish-as-reference-ranges-and-what-none-of-them-publish.1166330/post-14471509",
+      "retrieved": "2026-08-05",
+      "readDirectly": true,
+      "quote": "Method: automated acid/base titration",
+      "obtainedVia": "PDF supplied by the user. reef2reef.com returns HTTP 403 to script clients, so the file could not be fetched here; it was parsed locally once and is NOT committed to this repository."
+    },
+    "Sal": {
+      "family": "physical",
+      "lab": "oceamo",
+      "url": "https://en.oceamo.com/product-page/oceamo-icp-ms-meerwasseranalyse/",
+      "retrieved": "2026-08-05",
+      "quote": "Other methods: Conductivity (salinity), phosphate, SAK254"
+    },
+    "PO4": {
+      "family": "colorimetric-or-other",
+      "lab": "oceamo",
+      "url": "https://www.reef2reef.com/threads/what-three-icp-labs-publish-as-reference-ranges-and-what-none-of-them-publish.1166330/post-14471509",
+      "retrieved": "2026-08-05",
+      "readDirectly": true,
+      "quote": "Method: UV/VIS-Photometry",
+      "obtainedVia": "PDF supplied by the user. reef2reef.com returns HTTP 403 to script clients, so the file could not be fetched here; it was parsed locally once and is NOT committed to this repository."
+    },
+    "Be": {
+      "family": "icp",
+      "lab": "oceamo",
+      "url": "https://www.reef2reef.com/threads/what-three-icp-labs-publish-as-reference-ranges-and-what-none-of-them-publish.1166330/post-14471509",
+      "retrieved": "2026-08-05",
+      "readDirectly": true,
+      "quote": "Method: ICP-MS",
+      "obtainedVia": "PDF supplied by the user. reef2reef.com returns HTTP 403 to script clients, so the file could not be fetched here; it was parsed locally once and is NOT committed to this repository."
+    },
+    "Bi": {
+      "family": "icp",
+      "lab": "oceamo",
+      "url": "https://www.reef2reef.com/threads/what-three-icp-labs-publish-as-reference-ranges-and-what-none-of-them-publish.1166330/post-14471509",
+      "retrieved": "2026-08-05",
+      "readDirectly": true,
+      "quote": "Method: ICP-MS",
+      "obtainedVia": "PDF supplied by the user. reef2reef.com returns HTTP 403 to script clients, so the file could not be fetched here; it was parsed locally once and is NOT committed to this repository."
+    },
+    "Ce": {
+      "family": "icp",
+      "lab": "oceamo",
+      "url": "https://www.reef2reef.com/threads/what-three-icp-labs-publish-as-reference-ranges-and-what-none-of-them-publish.1166330/post-14471509",
+      "retrieved": "2026-08-05",
+      "readDirectly": true,
+      "quote": "Method: ICP-MS",
+      "obtainedVia": "PDF supplied by the user. reef2reef.com returns HTTP 403 to script clients, so the file could not be fetched here; it was parsed locally once and is NOT committed to this repository."
+    },
+    "Cs": {
+      "family": "icp",
+      "lab": "oceamo",
+      "url": "https://www.reef2reef.com/threads/what-three-icp-labs-publish-as-reference-ranges-and-what-none-of-them-publish.1166330/post-14471509",
+      "retrieved": "2026-08-05",
+      "readDirectly": true,
+      "quote": "Method: ICP-MS",
+      "obtainedVia": "PDF supplied by the user. reef2reef.com returns HTTP 403 to script clients, so the file could not be fetched here; it was parsed locally once and is NOT committed to this repository."
+    },
+    "Ru": {
+      "family": "icp",
+      "lab": "oceamo",
+      "url": "https://www.reef2reef.com/threads/what-three-icp-labs-publish-as-reference-ranges-and-what-none-of-them-publish.1166330/post-14471509",
+      "retrieved": "2026-08-05",
+      "readDirectly": true,
+      "quote": "Method: ICP-MS",
+      "obtainedVia": "PDF supplied by the user. reef2reef.com returns HTTP 403 to script clients, so the file could not be fetched here; it was parsed locally once and is NOT committed to this repository."
+    },
+    "Se": {
+      "family": "icp",
+      "lab": "oceamo",
+      "url": "https://en.oceamo.com/post/wasserwerte/selenium/",
+      "retrieved": "2026-08-05",
+      "quote": "Method: ICP-MS"
+    },
+    "Th": {
+      "family": "icp",
+      "lab": "oceamo",
+      "url": "https://www.reef2reef.com/threads/what-three-icp-labs-publish-as-reference-ranges-and-what-none-of-them-publish.1166330/post-14471509",
+      "retrieved": "2026-08-05",
+      "readDirectly": true,
+      "quote": "Method: ICP-MS",
+      "obtainedVia": "PDF supplied by the user. reef2reef.com returns HTTP 403 to script clients, so the file could not be fetched here; it was parsed locally once and is NOT committed to this repository."
+    },
+    "Tl": {
+      "family": "icp",
+      "lab": "oceamo",
+      "url": "https://www.reef2reef.com/threads/what-three-icp-labs-publish-as-reference-ranges-and-what-none-of-them-publish.1166330/post-14471509",
+      "retrieved": "2026-08-05",
+      "readDirectly": true,
+      "quote": "Method: ICP-MS",
+      "obtainedVia": "PDF supplied by the user. reef2reef.com returns HTTP 403 to script clients, so the file could not be fetched here; it was parsed locally once and is NOT committed to this repository."
+    },
+    "U": {
+      "family": "icp",
+      "lab": "oceamo",
+      "url": "https://www.reef2reef.com/threads/what-three-icp-labs-publish-as-reference-ranges-and-what-none-of-them-publish.1166330/post-14471509",
+      "retrieved": "2026-08-05",
+      "readDirectly": true,
+      "quote": "Method: ICP-MS",
+      "obtainedVia": "PDF supplied by the user. reef2reef.com returns HTTP 403 to script clients, so the file could not be fetched here; it was parsed locally once and is NOT committed to this repository."
+    }
+  }
+}
